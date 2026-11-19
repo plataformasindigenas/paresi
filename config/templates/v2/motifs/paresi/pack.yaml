@@ -1,0 +1,18 @@
+people: Haliti-Paresi
+elements:
+  band:
+    title: "Degraus do trançado"
+    description: "Um zigue-zague em degraus, preto sobre a cor da palha: a geometria que qualquer trançado diagonal produz nas peneiras e cestos de palha. Não copia uma peneira nem nenhum dos grafismos com nome publicados pela comunidade (Totahidyo, Matokolidyo, Halahalotyoita)."
+    sources:
+      - "Povo Haliti-Paresi / OPAN 2019, Plano de Gestão Territorial Haliti-Paresi, p. 69 (cestaria e grafismo)"
+      - "ISA, Povos Indígenas no Brasil, \"Paresí\" (peneiras e cestos de palha)"
+      - "research/2026-11-19-new-platforms/paresi.md §3, §8 (meta)"
+    drawn_by: "Claude, 2026-11-19"
+    approved: {by_role: coordinator, date: 2026-11-19, note: "approved by the coordinator under the communities' general approval"}
+  texture:
+    title: "Sarja"
+    description: "Diagonais em degraus muito claras, como um trançado em sarja de palha ou algodão visto de perto. Sem desenho."
+    sources:
+      - "Povo Haliti-Paresi / OPAN 2019, p. 69; ISA, \"Paresí\" (algodão tecido, cestaria)"
+    drawn_by: "Claude, 2026-11-19"
+    approved: {by_role: coordinator, date: 2026-11-19, note: "approved by the coordinator under the communities' general approval"}

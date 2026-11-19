@@ -1,0 +1,52 @@
+project_name: "Haliti-Paresi"
+site_title: "Haliti-Paresi"
+culture_name: "Haliti-Paresi"
+meta_prefix: "paresi"
+# ISO 639-3 da língua paresi (atributo lang no texto na língua).
+language_code: "pab"
+base_url: "https://paresi.terradoc.org"
+project_url: "https://plataformas.terradoc.org/"
+locales: ["pt", "en"]
+locale_labels:
+  pt: "Português"
+  en: "English"
+default_locale: "pt"
+bib_file: "references.bib"
+
+# Início (2026-11): só a enciclopédia e a bibliografia, com material publicado. O dicionário,
+# a fauna e as plantas entram quando os dados da pesquisa de campo chegarem.
+modules:
+  dictionary: { enabled: false }
+  encyclopedia: { enabled: true }
+  fauna: { enabled: false }
+  ethnobotany: { enabled: false }
+  bibliography: { enabled: true }
+  recordings: { enabled: false }
+  corpus: { enabled: false }
+  videos: { enabled: false }
+
+module_labels:
+  dictionary: "Dicionário"
+  encyclopedia: "Enciclopédia"
+  fauna: "Fauna"
+  ethnobotany: "Etnobotânica"
+  bibliography: "Bibliografia"
+
+# O alfabeto ainda não está definido: há mais de uma escrita em uso (CULTURA.md). Enquanto
+# isso o dicionário segue a ordem do português.
+
+theme:
+  templates: v2
+  pack: paresi
+  # As cores têm papéis e o nome do material de onde vêm (CULTURA.md).
+  palette:
+    ground: {color: "#F6F0E2", material: "algodão cru (kono)"}
+    ink: {color: "#1B1D24", material: "jenipapo (zana)"}
+    primary: {color: "#A3311F", material: "urucum (ahite)"}
+    fill: {color: "#D3B26A", material: "palha das peneiras (abali, tohiri)"}
+    muted: {color: "#675D4E", material: "látex de mangaba (katyola)"}
+  hero_people: false
+  hero_image: "images/peneiras.jpg"
+  hero_credit: "Daderot, Wikimedia Commons (CC0)"
+  hero_alt: "Duas peneiras paresi de palha trançada, com desenhos pretos, e bolas de mangaba, numa vitrine do Memorial dos Povos Indígenas"
+  favicon: "images/favicon.svg"
