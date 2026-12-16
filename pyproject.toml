@@ -1,0 +1,13 @@
+[project]
+name = "paresi"
+version = "0.1.0"
+description = "Plataforma digital da língua e da cultura Haliti-Paresi"
+requires-python = ">=3.11"
+dependencies = [
+    "terradoc==0.24.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.0.2",
+]

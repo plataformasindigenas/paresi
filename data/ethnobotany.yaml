@@ -1,0 +1,82 @@
+# Plantas da lista de palavras das Atividades (Brandão 2014), gerado por
+# scripts/prepare_ethnobotany.py. Pendências em REVISAO-DADOS.md.
+- id: 1
+  name_indigenous: kozeto
+  name_portuguese: milho
+  scientific_name: Zea mays
+  family: Poaceae
+  pic_link: images/ethnobotany_001_kozeto.jpg
+  pic_credit: Aquarela das Atividades da Plataforma Boe Eno Moto
+- id: 2
+  name_indigenous: konaho
+  name_portuguese: cará
+  pic_link: images/ethnobotany_002_konaho.svg
+  pic_credit: Desenho das Atividades desta plataforma
+- id: 3
+  name_indigenous: komata
+  name_portuguese: feijão
+  pic_link: images/ethnobotany_003_komata.svg
+  pic_credit: Desenho das Atividades desta plataforma
+- id: 4
+  name_indigenous: kani
+  name_portuguese: pequi
+  scientific_name: Caryocar brasiliense
+  family: Caryocaraceae
+  pic_link: images/ethnobotany_004_kani.svg
+  pic_credit: Desenho das Atividades desta plataforma
+- id: 5
+  name_indigenous: katyola
+  name_portuguese: mangaba
+  scientific_name: Hancornia speciosa
+  family: Apocynaceae
+  usage: artesanato
+  descriptions_of_use: Do látex se fazem bolas, entre elas a do jogo de cabeça, zikunahiti (enciclopédia,
+    Peneiras, cestos e algodão).
+  pic_link: images/ethnobotany_005_katyola.jpg
+  pic_credit: © João Medeiros, CC BY, via iNaturalist
+  pic_source: https://www.inaturalist.org/taxa/563886
+- id: 6
+  name_indigenous: alohe
+  name_portuguese: araticum
+  pic_link: images/ethnobotany_006_alohe.jpg
+  pic_credit: Domínio público (CC0), via iNaturalist
+  pic_source: https://www.inaturalist.org/taxa/563848
+- id: 7
+  name_indigenous: zohitya
+  name_portuguese: caju
+  pic_link: images/ethnobotany_007_zohitya.svg
+  pic_credit: Desenho das Atividades desta plataforma
+- id: 8
+  name_indigenous: ahite
+  name_portuguese: urucum
+  scientific_name: Bixa orellana
+  family: Bixaceae
+  usage: pintura
+  descriptions_of_use: Dá o vermelho da pintura (enciclopédia, Peneiras, cestos e algodão).
+  pic_link: images/ethnobotany_008_ahite.svg
+  pic_credit: Desenho das Atividades desta plataforma
+- id: 9
+  name_indigenous: zana
+  name_portuguese: jenipapo
+  scientific_name: Genipa americana
+  family: Rubiaceae
+  usage: pintura
+  descriptions_of_use: Dá o preto-azulado da pintura (enciclopédia, Peneiras, cestos e algodão).
+  pic_link: images/ethnobotany_009_zana.svg
+  pic_credit: Desenho das Atividades desta plataforma
+- id: 10
+  name_indigenous: kono
+  name_portuguese: algodão
+  usage: artesanato
+  descriptions_of_use: É fiado e tecido em redes, braçadeiras, cintos e zamata, as tipoias para carregar
+    bebês (enciclopédia, Peneiras, cestos e algodão).
+  pic_link: images/ethnobotany_010_kono.svg
+  pic_credit: Desenho das Atividades desta plataforma
+- id: 11
+  name_indigenous: walatse
+  name_portuguese: cabaça
+  scientific_name: Lagenaria siceraria
+  family: Cucurbitaceae
+  pic_link: images/ethnobotany_011_walatse.jpg
+  pic_credit: © Melinda Hoehn, CC BY-NC-SA, via iNaturalist
+  pic_source: https://www.inaturalist.org/taxa/164415

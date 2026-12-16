@@ -57,6 +57,10 @@ com o pedido da comunidade.
 
 - Início e enciclopédia: duas peneiras e bolas de mangaba, e uma rede de algodão, no Memorial
   dos Povos Indígenas (Brasília). Fotos de Daderot, Wikimedia Commons, domínio público (CC0).
+- Fauna, plantas e dicionário: as imagens das Atividades (fotos abertas da Wikimedia Commons e
+  do iNaturalist, aquarelas genéricas da plataforma Boe Eno Moto e desenhos das Atividades),
+  nenhuma com pessoas. O crédito e a origem de cada uma estão no próprio registro
+  (`pic_credit`, `pic_source`); as que talvez mostrem outra espécie estão em `REVISAO-DADOS.md`.
 
 ## Pendências com a comunidade
 
