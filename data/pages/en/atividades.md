@@ -5,7 +5,7 @@ nav: 2
 ---
 Games and exercises to learn, practise and share the **Haliti-Paresi language**, organized in folders by age, following the model of the Boe Eno Moto platform's Activities. They work on computers and phones, and most can be printed on A4.
 
-Haliti-Paresi children learn their own language first, and many do not yet speak Portuguese, so the activities show **no Portuguese to children**: clues are pictures, colours and numbers, and buttons use symbols. A **👩‍🏫 Professor** (teacher) button shows the Portuguese for teachers; instructions are marked 👩‍🏫 for teachers to explain in the language until Haliti-Paresi teachers write a translation (`data/atividades-instrucoes.tsv`).
+Haliti-Paresi children learn their own language first, and many do not yet speak Portuguese, so the activities show **no Portuguese to children**: clues are pictures, colours and numbers, and buttons use symbols. A **👩‍🏫 Professor** (teacher) button shows the Portuguese for teachers; instructions are marked 👩‍🏫 for teachers to explain in the language until Haliti-Paresi teachers write a translation later.
 
 ## Children aged 5 and 6
 

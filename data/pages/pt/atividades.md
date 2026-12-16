@@ -10,7 +10,7 @@ As crianças Haliti-Paresi aprendem primeiro a língua do povo, e muitas ainda n
 **não mostram português para as crianças**: as pistas são figuras, cores e números, e os botões usam símbolos (→ ✓ ↻ 🖨 🧽 ★).
 O botão **👩‍🏫 Professor**, no canto de cada página, mostra o português para a professora ou o professor. As instruções em
 português aparecem marcadas com 👩‍🏫, para serem lidas e explicadas na língua, até que as professoras e os professores Haliti-Paresi
-escrevam a tradução (arquivo `data/atividades-instrucoes.tsv`); com a tradução, a criança passa a ler a instrução em Haliti-Paresi.
+escrevam a tradução mais tarde; com a tradução, a criança passa a ler a instrução em Haliti-Paresi.
 
 ## Crianças de 5 e 6 anos
 
