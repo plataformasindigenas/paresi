@@ -13,13 +13,15 @@ locale_labels:
 default_locale: "pt"
 bib_file: "references.bib"
 
-# Início (2026-11): só a enciclopédia e a bibliografia, com material publicado. O dicionário,
-# a fauna e as plantas entram quando os dados da pesquisa de campo chegarem.
+# Os módulos da Enawenê-Nawê, com material publicado. O dicionário, a fauna e as plantas
+# começam (2026-12) com as palavras de Brandão (2014) que estão em data/atividades-palavras.tsv
+# (scripts/prepare_*.py) e crescem com os dados da pesquisa de campo. O corpus entra quando
+# houver textos que a comunidade queira publicar.
 modules:
-  dictionary: { enabled: false }
+  dictionary: { enabled: true }
   encyclopedia: { enabled: true }
-  fauna: { enabled: false }
-  ethnobotany: { enabled: false }
+  fauna: { enabled: true }
+  ethnobotany: { enabled: true }
   bibliography: { enabled: true }
   recordings: { enabled: false }
   corpus: { enabled: false }
