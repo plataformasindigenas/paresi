@@ -1,0 +1,177 @@
+#!/usr/bin/env python3
+"""Gera os dados e os desenhos de contorno do "Caderno de atividades" Haliti-Paresi.
+
+Mesmo formato do caderno da plataforma Boe Eno Moto (que veio do caderno de palavras Terena): escreva o
+nome, marque a correta, circule, ligue, enumere, complete as letras, conte as letras, ditado, desenhe,
+pintar, linhas, alfabeto para cobrir e ficha "eu sou". Palavras e desenhos são só desta plataforma.
+
+TODAS as palavras vêm de data/atividades-palavras.tsv (gramática de Brandão 2014, com página) e
+ainda serão conferidas por professoras e professores Haliti-Paresi. O script para se faltar uma palavra.
+
+Saídas:
+  static/atividades/caderno/caderno-dados.js   (palavras com desenho, alfabeto para cobrir, glossário)
+  static/atividades/caderno/contornos/*.png    (desenhos para pintar, tirados das aquarelas e dos desenhos)
+
+Uso:  python3 scripts/atividades/gerar_caderno.py [--sem-contornos]
+Precisa de: opencv-python-headless, numpy e google-chrome (para passar os desenhos SVG para PNG).
+"""
+import csv, json, os, shutil, subprocess, sys, tempfile, unicodedata
+
+RAIZ = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+ATIV = os.path.join(RAIZ, "static", "atividades")
+SAIDA = os.path.join(ATIV, "caderno")
+N = lambda s: unicodedata.normalize("NFC", s.strip())
+
+PAL = {}
+with open(os.path.join(RAIZ, "data", "atividades-palavras.tsv"), encoding="utf-8") as f:
+    for r in csv.DictReader((l for l in f if not l.startswith("#")), delimiter="\t"):
+        PAL[N(r["palavra"]).lower()] = r
+
+
+def pal(p):
+    if p not in PAL:
+        raise SystemExit(f"não está em data/atividades-palavras.tsv: {p}")
+    return PAL[p]
+
+
+# ---------------------------------------------------------------- palavras com desenho
+# Só aquarelas e desenhos (as fotos não viram bons contornos). Imagem em static/atividades/img/.
+DESENHOS = [
+    # aquarelas genéricas de animais e plantas (vindas do Boe Eno Moto, com crédito)
+    "tikore", "iyakare", "awo", "onore", "katxolo", "kawalo", "boloko", "mahiye", "kozeto",
+    # desenhos em aquarela feitos para esta plataforma (scripts/atividades/desenhar.py)
+    "kamae", "kaimare", "zoretse", "one", "tsehali", "irikati", "atya", "iyeti", "tyairi",
+    "hati", "koho", "ketse", "matalo", "zana", "ahite", "kani", "konaho", "zohitya", "kono",
+    "komata", "maha", "etseti",
+]
+
+# ---------------------------------------------------------------- alfabeto para cobrir (5 e 6 anos)
+# Mesmas 17 letras da atividade Alfabeto (7 e 8 anos); ordem e letras PROVISÓRIAS.
+# Quando nenhuma palavra com desenho começa com a letra, a letra aparece no meio da palavra.
+ALFABETO = [
+    ("a", "awo"), ("b", "boloko"), ("e", "etseti"), ("h", "hati"), ("i", "iyeti"), ("k", "kamae"),
+    ("l", "matalo"), ("m", "maha"), ("n", "one"), ("o", "onore"), ("r", "kaimare"), ("s", "tsehali"),
+    ("t", "tikore"), ("w", "kawalo"), ("x", "katxolo"), ("y", "iyakare"), ("z", "zoretse"),
+]
+
+# ---------------------------------------------------------------- glossário (categorias da lista)
+GRUPOS = [
+    ("animais", "Animais"), ("natureza", "Natureza"), ("plantas", "Plantas"), ("alimentos", "Alimentos"),
+    ("objetos", "Casa e objetos"), ("lugares", "Lugares"), ("pessoas", "Pessoas e família"),
+    ("corpo", "Corpo"), ("numeros", "Números"), ("cores", "Cores"), ("acoes", "Fazer"),
+    ("quando", "Quando"), ("dizer", "Como é"),
+]
+NOTAS = {
+    "cores": "Na língua as cores são verbos; aqui vai a raiz (Brandão 2014).",
+    "corpo": "Partes do corpo têm dono; aqui vai a forma sem dono (-ti), como na gramática.",
+}
+
+
+def chrome():
+    for c in ("google-chrome", "chromium", "chromium-browser"):
+        if shutil.which(c):
+            return c
+    raise SystemExit("precisa do google-chrome ou chromium para passar os SVG para PNG")
+
+
+def svg_png(src, png, tmp):
+    html = os.path.join(tmp, "p.html")
+    with open(html, "w") as f:
+        f.write(f'<html><body style="margin:0;background:#fff"><img src="file://{src}" style="width:1200px;height:900px;display:block"></body></html>')
+    subprocess.run([chrome(), "--headless", "--disable-gpu", "--no-sandbox", "--hide-scrollbars",
+                    "--window-size=1200,900", f"--screenshot={png}", "file://" + html],
+                   check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+
+
+def contorno(src, dst, desenho=False, tam=900):
+    import cv2, numpy as np
+    im = cv2.imread(src)
+    h, w = im.shape[:2]
+    s = tam / max(h, w)
+    im = cv2.resize(im, (int(w * s), int(h * s)), interpolation=cv2.INTER_AREA)
+    if desenho:
+        # desenho em formas limpas (desenhar.py --contorno): bordas de cor + borda de tudo o que não é branco
+        lab = cv2.cvtColor(cv2.GaussianBlur(im, (0, 0), 1.6), cv2.COLOR_BGR2LAB)
+        bordas = cv2.Canny(lab, 40, 90)
+        cheio = (cv2.cvtColor(im, cv2.COLOR_BGR2GRAY) < 246).astype(np.uint8) * 255
+        cheio = cv2.morphologyEx(cheio, cv2.MORPH_OPEN, np.ones((3, 3), np.uint8))
+        linha = cv2.bitwise_or(bordas, cv2.morphologyEx(cheio, cv2.MORPH_GRADIENT, np.ones((3, 3), np.uint8)))
+        minimo, grossura = 60, (3, 3)
+    else:
+        # aquarela: linhas escuras + bordas de cor
+        g = cv2.cvtColor(im, cv2.COLOR_BGR2GRAY)
+        d = cv2.divide(g, cv2.GaussianBlur(g, (0, 0), 9), scale=255)
+        lab = cv2.cvtColor(im, cv2.COLOR_BGR2LAB)
+        bordas = cv2.Canny(cv2.GaussianBlur(lab, (0, 0), 2.2), 30, 70)
+        linha = cv2.bitwise_or((d < 205).astype(np.uint8) * 255, bordas)
+        minimo, grossura = 40, (2, 2)
+    n, rot, est, _ = cv2.connectedComponentsWithStats(linha, 8)
+    manter = np.isin(rot, [i for i in range(1, n) if est[i, 4] >= minimo])
+    traco = cv2.dilate((manter * 255).astype(np.uint8), np.ones(grossura, np.uint8))
+    ys, xs = np.where(traco > 0)
+    m = 30
+    traco = traco[max(0, ys.min() - m):ys.max() + m, max(0, xs.min() - m):xs.max() + m]
+    out = cv2.GaussianBlur(255 - traco, (0, 0), 0.7)
+    out = (out // 32 * 32 + (out >= 224) * 31).astype(np.uint8)  # poucos tons de cinza: arquivo menor
+    cv2.imwrite(dst, out, [cv2.IMWRITE_PNG_COMPRESSION, 9])
+
+
+def main():
+    desenhos = []
+    for p in DESENHOS:
+        r = pal(p)
+        if not r["imagem"]:
+            raise SystemExit(f"{p} não tem imagem na lista")
+        desenhos.append({"palavra": p, "pt": r["portugues"], "grupo": r["categoria"], "cor": "img/" + r["imagem"],
+                         "contorno": f"caderno/contornos/{p}.png"})
+    por_palavra = {x["palavra"]: x for x in desenhos}
+
+    alfabeto = []
+    for letra, p in ALFABETO:
+        x = por_palavra[p]
+        if letra not in p:
+            raise SystemExit(f"a letra {letra} não está em {p}")
+        alfabeto.append({"letra": letra, "palavra": p, "pt": x["pt"], "contorno": x["contorno"], "cor": x["cor"]})
+
+    glossario = []
+    for cat, nome in GRUPOS:
+        ps = [{"palavra": k, "pt": r["portugues"], **({"img": "img/" + r["imagem"]} if r["imagem"] else {})}
+              for k, r in PAL.items() if r["categoria"] == cat]
+        g = {"grupo": nome, "palavras": ps}
+        if cat in NOTAS:
+            g["nota"] = NOTAS[cat]
+        glossario.append(g)
+    soltas = [k for k, r in PAL.items() if r["categoria"] not in dict(GRUPOS)]
+    if soltas:
+        raise SystemExit(f"categoria sem grupo no glossário: {soltas}")
+
+    with open(os.path.join(SAIDA, "caderno-dados.js"), "w", encoding="utf-8") as f:
+        f.write("// Caderno de atividades Haliti-Paresi: palavras com desenho, alfabeto para cobrir e glossário.\n")
+        f.write("// Palavras de data/atividades-palavras.tsv (Brandão 2014), a conferir com professoras e professores Haliti-Paresi.\n")
+        f.write("// Caminhos a partir de static/atividades/. Gerado por scripts/atividades/gerar_caderno.py:\n")
+        f.write("// edite o script, não este arquivo. O português (pt) aparece só no modo Professor.\n")
+        for nome, val in (("CADERNO_DESENHOS", desenhos), ("CADERNO_ALFABETO", alfabeto),
+                          ("CADERNO_GLOSSARIO", glossario)):
+            f.write(f"window.{nome} = {json.dumps(val, ensure_ascii=False, indent=1)};\n")
+
+    if "--sem-contornos" not in sys.argv:
+        os.makedirs(os.path.join(SAIDA, "contornos"), exist_ok=True)
+        with tempfile.TemporaryDirectory() as tmp:
+            # os desenhos SVG saem de novo, só com as formas (sem fundo, papel nem aquarela)
+            subprocess.run([sys.executable, os.path.join(RAIZ, "scripts", "atividades", "desenhar.py"),
+                            "--contorno", tmp], check=True, stdout=subprocess.DEVNULL)
+            for x in desenhos:
+                src = os.path.join(ATIV, x["cor"])
+                desenho = src.endswith(".svg")
+                if desenho:
+                    png = os.path.join(tmp, x["palavra"] + ".png")
+                    svg_png(os.path.join(tmp, x["palavra"] + ".svg"), png, tmp)
+                    src = png
+                contorno(src, os.path.join(ATIV, x["contorno"]), desenho=desenho)
+
+    print(f"{len(desenhos)} desenhos, {len(alfabeto)} letras, "
+          f"{sum(len(g['palavras']) for g in glossario)} palavras no glossário")
+
+
+if __name__ == "__main__":
+    main()

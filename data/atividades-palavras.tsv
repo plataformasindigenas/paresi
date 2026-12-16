@@ -1,0 +1,112 @@
+# Palavras Haliti-Paresi das Atividades. Fonte de todas: Brandão, A. P. B. (2014), A reference grammar of Paresi-Haliti (Arawak),
+# tese, Universidade do Texas em Austin (https://hdl.handle.net/2152/24847). "pagina" = página impressa da tese; "glosa_fonte" = tradução em inglês da tese.
+# Escrita: a ortografia de trabalho da tese (a mesma usada na enciclopédia desta plataforma). TODAS as palavras ainda serão conferidas
+# por professoras e professores Haliti-Paresi, que podem trocar a grafia (por exemplo para a do livro Zozoiterô) ou a palavra: edite aqui e rode
+# python3 scripts/atividades/gerar_dados.py
+palavra	portugues	categoria	pagina	glosa_fonte	imagem	credito_imagem
+txini	onça	animais	180	jaguar	txini.jpg	Charles J. Sharp, CC BY-SA 4.0, via Wikimedia Commons (foto Onça pintada usada na Plataforma Boe Eno Moto)
+kotyoi	anta	animais	57	tapir	kotyoi.jpg	Bernard DUPONT from FRANCE, CC BY-SA 2.0, via Wikimedia Commons (foto Anta usada na Plataforma Boe Eno Moto)
+azama	veado	animais	84	deer	azama.jpg	Raul654., CC BY-SA 3.0, via Wikimedia Commons (foto Cariacu / Veado Galheiro usada na Plataforma Boe Eno Moto)
+hawaretse	queixada	animais	153	peccary	hawaretse.jpg	Ana_Cotta, CC BY 2.0, via Wikimedia Commons (foto Queixada usada na Plataforma Boe Eno Moto)
+oli	capivara	animais	162	capybara	oli.jpg	Clodomiro Esteves Junior, CC BY-SA 4.0, via Wikimedia Commons (foto Capivara usada na Plataforma Boe Eno Moto)
+tikore	tamanduá-bandeira	animais	272	giant anteater	tikore.jpg	Aquarela das Atividades da Plataforma Boe Eno Moto (desenho genérico, sem nada próprio de um povo)
+iyakare	jacaré	animais	235	alligator	iyakare.jpg	Aquarela das Atividades da Plataforma Boe Eno Moto (desenho genérico, sem nada próprio de um povo)
+awo	ema	animais	23	emu (= ema)	awo.jpg	Aquarela das Atividades da Plataforma Boe Eno Moto (desenho genérico, sem nada próprio de um povo)
+onore	garça	animais	24	heron	onore.jpg	Aquarela das Atividades da Plataforma Boe Eno Moto (desenho genérico, sem nada próprio de um povo)
+kalo	arara-vermelha	animais	23	scarlet macaw	kalo.jpg	Travis Isaacs from Grapevine, TX, USA, CC BY 2.0, via Wikimedia Commons (foto Araracanga (arara vermelha) usada na Plataforma Boe Eno Moto)
+koili	periquito	animais	170	parakeet	koili.jpg	Dario Sanches from SÃO PAULO, BRASIL, CC BY-SA 2.0, via Wikimedia Commons (foto Periquito-verde usada na Plataforma Boe Eno Moto)
+ahoza	lobo-guará	animais	37	wolf (/ahoθa/)	ahoza.jpg	Whaldener Endo, CC0, via Wikimedia Commons (foto Lobo Guará usada na Plataforma Boe Eno Moto)
+kali	sapo	animais	23	frog		
+kohatse	peixe	animais	83	fish	kohatse.jpg	User:Haplochromis, CC BY-SA 3.0, via Wikimedia Commons (foto Lambari usada na Plataforma Boe Eno Moto)
+katxolo	cachorro	animais	84	dog	katxolo.jpg	Aquarela das Atividades da Plataforma Boe Eno Moto (desenho genérico, sem nada próprio de um povo)
+kawalo	cavalo	animais	172	horse	kawalo.jpg	Aquarela das Atividades da Plataforma Boe Eno Moto (desenho genérico, sem nada próprio de um povo)
+boloko	porco	animais	30	pig	boloko.jpg	Aquarela das Atividades da Plataforma Boe Eno Moto (desenho genérico, sem nada próprio de um povo)
+mahiye	morcego	animais	249	bat	mahiye.jpg	Aquarela das Atividades da Plataforma Boe Eno Moto (desenho genérico, sem nada próprio de um povo)
+takoira	galinha	animais	114	chicken (também tyakoira)		
+kamae	sol	natureza	176	sun	kamae.svg	Desenho das Atividades (scripts/atividades/desenhar.py)
+kaimare	lua	natureza	176	moon	kaimare.svg	Desenho das Atividades (scripts/atividades/desenhar.py)
+zoretse	estrela	natureza	176	star	zoretse.svg	Desenho das Atividades (scripts/atividades/desenhar.py)
+one	água	natureza	25	water	one.svg	Desenho das Atividades (scripts/atividades/desenhar.py)
+tsehali	pedra	natureza	38	rock	tsehali.svg	Desenho das Atividades (scripts/atividades/desenhar.py)
+irikati	fogo	natureza	42	fire	irikati.svg	Desenho das Atividades (scripts/atividades/desenhar.py)
+atya	árvore	natureza	124	tree	atya.svg	Desenho das Atividades (scripts/atividades/desenhar.py)
+iyeti	flor	natureza	55	flower (/ijeti/)	iyeti.svg	Desenho das Atividades (scripts/atividades/desenhar.py)
+tyairi	serra	natureza	99	mountain	tyairi.svg	Desenho das Atividades (scripts/atividades/desenhar.py)
+koloho	mata	natureza	252	forest	koloho.svg	Desenho das Atividades (scripts/atividades/desenhar.py)
+makiya	noite	natureza	138	night		
+ferakoa	dia	natureza	36	day		
+waikohe	terra	natureza	171	land		
+warekoaho	córrego	natureza	172	stream		
+hati	casa	objetos	23	house	hati.svg	Desenho das Atividades (scripts/atividades/desenhar.py)
+maka	rede	objetos	-2	hammock	maka.jpg	Daderot, Wikimedia Commons (CC0) — foto da enciclopédia desta plataforma
+abali	peneira	objetos	23	sieve	abali.jpg	Daderot, Wikimedia Commons (CC0) — foto da enciclopédia desta plataforma
+koho	cesto	objetos	32	basket	koho.svg	Desenho das Atividades (scripts/atividades/desenhar.py)
+ketse	faca	objetos	31	knife	ketse.svg	Desenho das Atividades (scripts/atividades/desenhar.py)
+matalo	panela	objetos	122	pot	matalo.svg	Desenho das Atividades (scripts/atividades/desenhar.py)
+walatse	cabaça	objetos	34	gourd	walatse.jpg	Melinda Hoehn, CC BY-NC-SA, via iNaturalist (foto Cabaça usada na Plataforma Boe Eno Moto)
+kozeto	milho	plantas	162	corn	kozeto.jpg	Aquarela das Atividades da Plataforma Boe Eno Moto (desenho genérico, sem nada próprio de um povo)
+katyola	mangaba	plantas	182	mangaba	katyola.jpg	João Medeiros, CC BY, via iNaturalist (foto Mangaba usada na Plataforma Boe Eno Moto)
+zana	jenipapo	plantas	193	genipap	zana.svg	Desenho das Atividades (scripts/atividades/desenhar.py)
+ahite	urucum	plantas	171	annatto	ahite.svg	Desenho das Atividades (scripts/atividades/desenhar.py)
+alohe	araticum	plantas	170	araticuna	alohe.jpg	Domínio público (CC0), via iNaturalist (foto Marolo / araticum / cabeça-de-nego usada na Plataforma Boe Eno Moto)
+kani	pequi	plantas	122	pequi	kani.svg	Desenho das Atividades (scripts/atividades/desenhar.py)
+konaho	cará	plantas	196	yam	konaho.svg	Desenho das Atividades (scripts/atividades/desenhar.py)
+zohitya	caju	plantas	178	cashew	zohitya.svg	Desenho das Atividades (scripts/atividades/desenhar.py)
+kono	algodão	plantas	170	cotton	kono.svg	Desenho das Atividades (scripts/atividades/desenhar.py)
+komata	feijão	plantas	150	bean	komata.svg	Desenho das Atividades (scripts/atividades/desenhar.py)
+maha	mel	alimentos	83	honey	maha.svg	Desenho das Atividades (scripts/atividades/desenhar.py)
+etseti	ovo	alimentos	171	egg	etseti.svg	Desenho das Atividades (scripts/atividades/desenhar.py)
+tolohe	farinha	alimentos	171	manioc flour		
+haliti	gente, pessoa	pessoas	29	person		
+ena	homem	pessoas	32	man		
+ohiro	mulher	pessoas	25	woman		
+zoima	criança	pessoas	109	child		
+zoimahaliti	menino	pessoas	139	boy		
+zoimahaloti	menina	pessoas	317	girl		
+aba	pai	pessoas	167	dad (vocativo)		
+ama	mãe	pessoas	167	mom (vocativo)		
+abe	avó	pessoas	30	grandmother		
+atyotyo	avô	pessoas	320	grandpa		
+tsiriti	cabeça	corpo	164	head (tsiri-ti)		
+tsekatseti	cabelo	corpo	188	hair		
+zotseti	olho	corpo	62	eye (zotse-ti)		
+tihoti	rosto	corpo	38	face		
+kili	nariz	corpo	180	nose (kili-)		
+kanatse	boca	corpo	45	mouth		
+aikoliti	dente	corpo	164	tooth		
+tinihiti	orelha	corpo	164	ear (tinihi-ti)		
+hinoti	pescoço	corpo	38	neck		
+kano	braço	corpo	181	arm (kano-)		
+kahiti	mão	corpo	164	hand (kahi-ti)		
+kitxiti	pé	corpo	164	foot (kitxi-ti)		
+kaolitse	joelho	corpo	188	knee		
+hatita	um	numeros	104	one		
+hinama	dois	numeros	104	two		
+hanama	três	numeros	104	three		
+zalakakoa	quatro	numeros	104	four		
+hakahe	cinco	numeros	106	five, one hand		
+zotya	vermelho	cores	262	be.red		
+kiya	preto	cores	205	be.black		
+iyoma	branco	cores	347	be.white		
+txika	amarelo	cores	44	be.yellow		
+tihola	verde	cores	441	be.green		
+waiya	ver	acoes	24	see		
+tsema	ouvir	acoes	65	hear		
+tema	correr	acoes	30	run		
+tera	beber	acoes	68	drink		
+zera	cantar	acoes	201	sing		
+irai	falar	acoes	42	talk		
+zane	ir	acoes	81	go		
+tona	andar	acoes	61	walk		
+kafaka	ontem	quando	36	yesterday		
+makani	amanhã	quando	69	tomorrow		
+kalikini	agora	quando	107	now		
+waiye	bom	dizer	104	good		
+waiyehare	bonito	dizer	97	beautiful		
+kalore	grande	dizer	25	big		
+kirane	pequeno	dizer	105	small		
+matsene	roça	lugares	95	field		
+weteko	terreiro	lugares	124	yard		
+tyako	barriga	corpo	48	stomach (e=tyako)		
+natyo	eu	pessoas	85	1sg (pronome pessoal)		
+ealiti	nome	pessoas	165	name (forma não possuída; en=eare his name)		
