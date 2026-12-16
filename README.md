@@ -7,10 +7,11 @@ Plataforma digital da língua e da cultura Haliti-Paresi, parte da
 **Em preparação.** O site tem os módulos da Enawenê-Nawê: dicionário, fauna, plantas,
 enciclopédia e bibliografia, mais as Atividades para crianças. Tudo vem de fontes publicadas;
 o dicionário, a fauna e as plantas começam com as palavras da gramática de Brandão (2014) e
-crescem com os dados da pesquisa de campo (pendências em `REVISAO-DADOS.md`). Por enquanto o
-site está só em prévia, no ramo `inicio`:
-<https://previews.terradoc.org/paresi/inicio/>. Quando a comunidade tiver visto, vai para
-`master` e fica em <https://paresi.terradoc.org/>.
+crescem com os dados da pesquisa de campo (pendências em `REVISAO-DADOS.md`).
+
+O site está em <https://paresi.terradoc.org/> (ramo `master`), publicado em 2026-12-16 antes da
+revisão da comunidade; qualquer conteúdo sai ou muda a pedido dela. Os outros ramos viram prévias
+em `https://previews.terradoc.org/paresi/<ramo>/`.
 
 | O quê | Onde |
 |---|---|
