@@ -63,7 +63,7 @@
   </section>
 
   <section class="teacher so-professor">
-    <p id="baixar" hidden><a class="download" href="alfabeto-haliti-paresi.mp4" download>Baixar o vídeo (MP4)</a> — versão com a melodia instrumental, para usar sem internet ou compartilhar.</p>
+    <p id="baixar" hidden><a class="download" id="baixar-link" download>Baixar o vídeo (MP4)</a> — versão com a melodia instrumental, para usar sem internet ou compartilhar.</p>
     <p class="note" id="status"></p>
     <p class="note">Letras da escrita da gramática de Brandão (2014), a mesma da enciclopédia desta plataforma: a b e h i k l m n o r s t w x y z
     (a letra <b>f</b> fica de fora do vídeo por enquanto: aparece em poucas palavras, como <i lang="pab">ferakoa</i>, dia). A escrita e a ordem das letras
@@ -74,8 +74,14 @@
   </section>
 </main>
 <script>
-  // mostra o link do MP4 só se o arquivo existir na pasta
-  fetch('alfabeto-haliti-paresi.mp4', { method: 'HEAD' }).then(r => { if (r.ok) document.getElementById('baixar').hidden = false; }).catch(() => {});
+  // mostra o link do MP4 só se o arquivo existir na pasta (o endereço entra aqui, e não no
+  // HTML, para a verificação de links não acusar um arquivo que ainda não foi gravado)
+  const video = 'alfabeto-haliti-paresi.mp4';
+  fetch(video, { method: 'HEAD' }).then(r => {
+    if (!r.ok) return;
+    document.getElementById('baixar-link').href = video;
+    document.getElementById('baixar').hidden = false;
+  }).catch(() => {});
 </script>
 </body>
 </html>
