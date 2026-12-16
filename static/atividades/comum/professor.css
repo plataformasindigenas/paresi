@@ -1,0 +1,19 @@
+/* Atividades Haliti-Paresi — modo do professor.
+ * As crianças falam só Haliti-Paresi: o português (traduções, nomes em português) fica escondido e
+ * aparece só quando a professora ou o professor liga o botão "Professor". */
+body:not(.professor) .so-professor { display: none !important; }
+.botao-professor { position: fixed; right: 12px; bottom: 12px; z-index: 50; font: 700 14px/1 "Nunito", "Trebuchet MS", system-ui, sans-serif;
+  background: #fff; color: #1B1D24; border: 2px solid #A3311F; border-radius: 999px; padding: 9px 14px; cursor: pointer;
+  box-shadow: 0 2px 6px rgba(0,0,0,.15); }
+.botao-professor[aria-pressed="true"] { background: #A3311F; color: #fff; }
+.instrucao-pt { position: relative; }
+.instrucao-pt::before { content: "👩‍🏫 "; }
+body.professor .so-professor.pt-professor { color: #675D4E; font-style: italic; }
+/* marca 👩‍🏫 só nas instruções; rótulos, botões e opções ficam sem ela */
+.rotulo .instrucao-pt::before, label .instrucao-pt::before, button .instrucao-pt::before, h1 .instrucao-pt::before,
+h2 .instrucao-pt::before, h3 .instrucao-pt::before, .banco-nome .instrucao-pt::before, li .instrucao-pt::before { content: none; }
+/* dicas em português dentro dos campos de escrever: só no modo professor */
+body:not(.professor) .campo:empty::before { content: "✎"; }
+body:not(.professor) input::placeholder, body:not(.professor) textarea::placeholder { color: transparent; }
+/* na folha impressa para a criança, sem o português */
+@media print { .botao-professor, .pt-professor { display: none !important; } }

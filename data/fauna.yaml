@@ -1,0 +1,106 @@
+# Animais da lista de palavras das Atividades (Brandão 2014), gerado por
+# scripts/prepare_fauna.py. Pendências em REVISAO-DADOS.md.
+- id: 1
+  name_indigenous: txini
+  name_portuguese: onça
+  scientific_name: Panthera onca
+  category: mamífero
+  pic_link: images/fauna_001_txini.jpg
+  pic_credit: © Charles J. Sharp, CC BY-SA 4.0, via Wikimedia Commons
+  pic_source: https://commons.wikimedia.org/wiki/File:Jaguar_(Panthera_onca_palustris)_female_Piquiri_River_2.JPG
+- id: 2
+  name_indigenous: kotyoi
+  name_portuguese: anta
+  scientific_name: Tapirus terrestris
+  category: mamífero
+  pic_link: images/fauna_002_kotyoi.jpg
+  pic_credit: © Bernard DUPONT from FRANCE, CC BY-SA 2.0, via Wikimedia Commons
+  pic_source: https://commons.wikimedia.org/wiki/File:Lowland_Tapir_(Tapirus_terrestris)_male_out_of_the_forest_..._-_Flickr_-_berniedup.jpg
+- id: 3
+  name_indigenous: azama
+  name_portuguese: veado
+  category: mamífero
+  pic_link: images/fauna_003_azama.jpg
+  pic_credit: © Raul654., CC BY-SA 3.0, via Wikimedia Commons
+  pic_source: https://commons.wikimedia.org/wiki/File:White-tailed_deer_(Odocoileus_virginianus)_grazing_-_20050809.jpg
+- id: 4
+  name_indigenous: hawaretse
+  name_portuguese: queixada
+  scientific_name: Tayassu pecari
+  category: mamífero
+  pic_link: images/fauna_004_hawaretse.jpg
+  pic_credit: © Ana_Cotta, CC BY 2.0, via Wikimedia Commons
+  pic_source: https://commons.wikimedia.org/wiki/File:Tayassu_pecari_-Brazil-8.jpg
+- id: 5
+  name_indigenous: oli
+  name_portuguese: capivara
+  scientific_name: Hydrochoerus hydrochaeris
+  category: mamífero
+  pic_link: images/fauna_005_oli.jpg
+  pic_credit: © Clodomiro Esteves Junior, CC BY-SA 4.0, via Wikimedia Commons
+  pic_source: https://commons.wikimedia.org/wiki/File:Capivara(Hydrochoerus_hydrochaeris).jpg
+- id: 6
+  name_indigenous: tikore
+  name_portuguese: tamanduá-bandeira
+  scientific_name: Myrmecophaga tridactyla
+  category: mamífero
+  pic_link: images/fauna_006_tikore.jpg
+  pic_credit: Aquarela das Atividades da Plataforma Boe Eno Moto
+- id: 7
+  name_indigenous: ahoza
+  name_portuguese: lobo-guará
+  scientific_name: Chrysocyon brachyurus
+  category: mamífero
+  pic_link: images/fauna_007_ahoza.jpg
+  pic_credit: Whaldener Endo, CC0, via Wikimedia Commons
+  pic_source: https://commons.wikimedia.org/wiki/File:Chrysocyon_brachyurus_205682420.jpg
+- id: 8
+  name_indigenous: mahiye
+  name_portuguese: morcego
+  category: mamífero
+  pic_link: images/fauna_008_mahiye.jpg
+  pic_credit: Aquarela das Atividades da Plataforma Boe Eno Moto
+- id: 9
+  name_indigenous: awo
+  name_portuguese: ema
+  scientific_name: Rhea americana
+  category: ave
+  pic_link: images/fauna_009_awo.jpg
+  pic_credit: Aquarela das Atividades da Plataforma Boe Eno Moto
+- id: 10
+  name_indigenous: onore
+  name_portuguese: garça
+  category: ave
+  pic_link: images/fauna_010_onore.jpg
+  pic_credit: Aquarela das Atividades da Plataforma Boe Eno Moto
+- id: 11
+  name_indigenous: kalo
+  name_portuguese: arara-vermelha
+  category: ave
+  pic_link: images/fauna_011_kalo.jpg
+  pic_credit: © Travis Isaacs from Grapevine, TX, USA, CC BY 2.0, via Wikimedia Commons
+  pic_source: https://commons.wikimedia.org/wiki/File:Ara_macao_-Fort_Worth_Zoo-8.jpg
+- id: 12
+  name_indigenous: koili
+  name_portuguese: periquito
+  category: ave
+  pic_link: images/fauna_012_koili.jpg
+  pic_credit: © Dario Sanches from SÃO PAULO, BRASIL, CC BY-SA 2.0, via Wikimedia Commons
+  pic_source: https://commons.wikimedia.org/wiki/File:PERIQUITO-RICO_(_Brotogeris_tirica)_(2087239475).jpg
+- id: 13
+  name_indigenous: iyakare
+  name_portuguese: jacaré
+  category: réptil
+  pic_link: images/fauna_013_iyakare.jpg
+  pic_credit: Aquarela das Atividades da Plataforma Boe Eno Moto
+- id: 14
+  name_indigenous: kali
+  name_portuguese: sapo
+  category: anfíbio
+- id: 15
+  name_indigenous: kohatse
+  name_portuguese: peixe
+  category: peixe
+  pic_link: images/fauna_015_kohatse.jpg
+  pic_credit: © User:Haplochromis, CC BY-SA 3.0, via Wikimedia Commons
+  pic_source: https://commons.wikimedia.org/wiki/File:Astyanax_mexicanus.JPG
