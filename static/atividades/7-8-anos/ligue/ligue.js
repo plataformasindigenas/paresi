@@ -55,14 +55,14 @@
       $("#aviso").textContent = ligados === POR_RODADA ? "★" : "";
       if (ligados === POR_RODADA) {
         const ultima = r === rodadas.length - 1;
-        $("#acoes").innerHTML = `<button type="button" class="btn principal" aria-label="${ultima ? "Ver resultado" : "Próxima"}">${ultima ? "★" : "→"}</button>`;
+        $("#acoes").innerHTML = `<button type="button" class="btn principal" aria-label="${ultima ? "Ver resultado" : "Próxima"}">${ultima ? "★ Ver resultado" : "→ Próxima"}</button>`;
         const prox = $("#acoes .btn"); prox.focus();
         prox.onclick = () => { if (ultima) fim(); else { r++; mostraRodada(); } };
       }
     } else {
       erros++;
       [a, b].forEach(x => { x.classList.add("errado"); setTimeout(() => x.classList.remove("errado"), 350); });
-      $("#aviso").textContent = "↻";
+      $("#aviso").textContent = "↻ Tente de novo";
     }
   }
 
@@ -83,7 +83,7 @@
       <p class="so-professor">As palavras, com a tradução em português:</p>
       <ul class="traducao so-professor">${todas.map(it => `<li><b lang="pab">${esc(it.palavra)}</b> — ${esc(it.pt)}</li>`).join("")}</ul>
       ${todas.some(it => it.credito) ? `<p class="nota">Fotos: ${todas.filter(it => it.credito).map(it => `${esc(it.pt)}: ${esc(it.credito)}`).join(" · ")}.</p>` : ""}
-      <button type="button" class="btn principal" id="denovo" aria-label="Jogar de novo">↻</button>
+      <button type="button" class="btn principal" id="denovo" aria-label="Jogar de novo">↻ Jogar de novo</button>
     </div>`;
     $("#denovo").onclick = novoJogo;
   }

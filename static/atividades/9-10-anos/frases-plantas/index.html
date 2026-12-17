@@ -81,8 +81,8 @@
       <button data-i18n="frases-plantas.aba.escreva" type="button" data-aba="escreva" data-titulo="Escreva as suas frases">Escreva</button>
     </div>
     <div class="acoes-folha">
-      <button type="button" class="btn principal" data-acao="imprimir" aria-label="Imprimir esta parte" title="Imprimir esta parte">🖨</button>
-      <button type="button" class="btn" data-acao="limpar" aria-label="Apagar" title="Apagar">✕</button>
+      <button type="button" class="btn principal" data-acao="imprimir" aria-label="Imprimir esta parte" title="Imprimir esta parte">🖨 Imprimir esta parte</button>
+      <button type="button" class="btn" data-acao="limpar" aria-label="Apagar" title="Apagar">✕ Apagar</button>
     </div>
   </div>
 
@@ -172,7 +172,7 @@
       var frase = el("p", { "class": "frase" }); mostrarFrase(frase, q, false);
       var ops = el("div", { "class": "opcoes-frase" });
       var ret = el("p", { "class": "retorno", "aria-live": "polite" });
-      var prox = el("button", { type: "button", "class": "btn principal", disabled: "", texto: n === ordem.length - 1 ? "★" : "→", "aria-label": n === ordem.length - 1 ? "Ver resultado" : "Próxima" });
+      var prox = el("button", { type: "button", "class": "btn principal", disabled: "", texto: n === ordem.length - 1 ? "★ Ver resultado" : "→ Próxima", "aria-label": n === ordem.length - 1 ? "Ver resultado" : "Próxima" });
       var vistos = {}; vistos[opcaoDe(q)[0]] = 1;
       var outras = embaralhar(itens).filter(function (x) { var k = opcaoDe(x)[0]; if (vistos[k]) return false; vistos[k] = 1; return true; }).slice(0, 3);
       embaralhar([q].concat(outras)).forEach(function (x) {
@@ -191,11 +191,11 @@
         ops.appendChild(b);
       });
       prox.addEventListener("click", function () { n++; if (n < ordem.length) pergunta(); else fim(); });
-      var rei = el("button", { type: "button", "class": "btn", texto: "↺", "aria-label": "Recomeçar" }); rei.addEventListener("click", iniciar);
+      var rei = el("button", { type: "button", "class": "btn", texto: "↺ Recomeçar", "aria-label": "Recomeçar" }); rei.addEventListener("click", iniciar);
       [placar, frase, ops, ret, el("div", { "class": "linha-acoes" }, [rei, prox])].forEach(function (e) { caixa.appendChild(e); });
     }
     function fim() {
-      var p = pontos / ordem.length, b = el("button", { type: "button", "class": "btn principal", texto: "↻", "aria-label": "Jogar de novo" });
+      var p = pontos / ordem.length, b = el("button", { type: "button", "class": "btn principal", texto: "↻ Jogar de novo", "aria-label": "Jogar de novo" });
       b.addEventListener("click", iniciar);
       caixa.innerHTML = "";
       caixa.appendChild(el("div", { "class": "fim-jogo" }, [el("div", { "class": "estrelas", texto: estrelas(p) }),
@@ -235,11 +235,11 @@
       var q = ordem[n], palavras = q.bor.split(/\s+/), montadas = [], erros = 0;
       caixa.innerHTML = "";
       var placar = el("div", { "class": "placar" }, [el("span", { texto: (n + 1) + " / " + ordem.length }), el("b", { texto: "★ " + pontos })]);
-      var trad = el("p", { "class": "traducao so-professor" }, [document.createTextNode("👩‍🏫 Diga em voz alta: "), el("b", { lang: "pab", texto: q.bor }), document.createTextNode(" (" + q.pt + ")")]);
+      var trad = el("p", { "class": "traducao so-professor" }, [document.createTextNode("Diga em voz alta: "), el("b", { lang: "pab", texto: q.bor }), document.createTextNode(" (" + q.pt + ")")]);
       var alvo = el("div", { "class": "montar-alvo", "aria-live": "polite", lang: "pab" });
       var pecas = el("div", { "class": "pecas", lang: "pab" });
       var ret = el("p", { "class": "retorno", "aria-live": "polite" });
-      var prox = el("button", { type: "button", "class": "btn principal", disabled: "", texto: n === ordem.length - 1 ? "★" : "→", "aria-label": n === ordem.length - 1 ? "Ver resultado" : "Próxima" });
+      var prox = el("button", { type: "button", "class": "btn principal", disabled: "", texto: n === ordem.length - 1 ? "★ Ver resultado" : "→ Próxima", "aria-label": n === ordem.length - 1 ? "Ver resultado" : "Próxima" });
       var mist = embaralhar(palavras); if (palavras.length > 1) while (mist.join(" ") === q.bor) mist = embaralhar(palavras);
       mist.forEach(function (p) {
         var b = el("button", { type: "button", "class": "peca", texto: p });
@@ -258,11 +258,11 @@
         pecas.appendChild(b);
       });
       prox.addEventListener("click", function () { n++; if (n < ordem.length) mostrar(); else fim(); });
-      var rei = el("button", { type: "button", "class": "btn", texto: "↺", "aria-label": "Recomeçar" }); rei.addEventListener("click", iniciar);
+      var rei = el("button", { type: "button", "class": "btn", texto: "↺ Recomeçar", "aria-label": "Recomeçar" }); rei.addEventListener("click", iniciar);
       [placar, trad, alvo, pecas, ret, el("div", { "class": "linha-acoes" }, [rei, prox])].forEach(function (e) { caixa.appendChild(e); });
     }
     function fim() {
-      var b = el("button", { type: "button", "class": "btn principal", texto: "↻", "aria-label": "Jogar de novo" }); b.addEventListener("click", iniciar);
+      var b = el("button", { type: "button", "class": "btn principal", texto: "↻ Jogar de novo", "aria-label": "Jogar de novo" }); b.addEventListener("click", iniciar);
       caixa.innerHTML = "";
       caixa.appendChild(el("div", { "class": "fim-jogo" }, [el("div", { "class": "estrelas", texto: estrelas(pontos / ordem.length) }),
         el("p", { texto: pontos + " / " + ordem.length }), b]));

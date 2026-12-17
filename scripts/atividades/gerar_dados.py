@@ -7,8 +7,8 @@ palavra usada aqui não estiver na lista. Nada de outro povo entra (só as aquar
 de animais e plantas, com crédito). Fica de fora o que se liga às flautas e aos rituais (CULTURA.md):
 cobras, escorpiões, flechas, chocalhos, plumária.
 
-As crianças Haliti-Paresi aprendem primeiro a língua do povo: as atividades não mostram português para
-a criança (o português fica só no modo 👩‍🏫 Professor).
+As atividades são bilíngues: as crianças Haliti-Paresi falam Haliti-Paresi e português, e o português
+fica à vista ao lado das palavras.
 
     python3 scripts/atividades/gerar_dados.py
 """

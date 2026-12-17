@@ -28,9 +28,9 @@
       <button data-i18n="escrever.aba.diario" type="button" data-aba="diario" data-titulo="Meu diário">Diário</button>
     </div>
     <div class="acoes-folha">
-      <button type="button" class="btn principal" data-acao="imprimir" aria-label="Imprimir o que escrevi" title="Imprimir o que escrevi">🖨 ✎</button>
-      <button type="button" class="btn" data-acao="imprimir-branco" aria-label="Imprimir folha em branco" title="Imprimir folha em branco">🖨 ☐</button>
-      <button type="button" class="btn" data-acao="limpar" aria-label="Apagar" title="Apagar">✕</button>
+      <button type="button" class="btn principal" data-acao="imprimir" aria-label="Imprimir o que escrevi" title="Imprimir o que escrevi">🖨 ✎ Imprimir o que escrevi</button>
+      <button type="button" class="btn" data-acao="imprimir-branco" aria-label="Imprimir folha em branco" title="Imprimir folha em branco">🖨 ☐ Imprimir folha em branco</button>
+      <button type="button" class="btn" data-acao="limpar" aria-label="Apagar" title="Apagar">✕ Apagar</button>
     </div>
   </div>
 
@@ -47,7 +47,7 @@
     <section data-painel="conto">
       <p class="instrucao" data-i18n="escrever.instrucao.planeje-e-escreva-um">Planeje e escreva um conto <b>em Haliti-Paresi</b>.</p>
       <div class="bloco nao-imprime">
-        <button type="button" class="btn" id="sortear" aria-label="Sortear uma ideia">🎲</button> <span class="so-professor" id="problema-sorteado"></span>
+        <button type="button" class="btn" id="sortear" aria-label="Sortear uma ideia">🎲 Sortear uma ideia</button> <span class="so-professor" id="problema-sorteado"></span>
       </div>
       <div class="bloco"><span class="rotulo" data-i18n="escrever.rotulo.ideia">Ideia</span><input class="linha" data-campo="conto-ideia" aria-label="Ideia do conto"></div>
       <div data-banco></div>
@@ -123,7 +123,7 @@
     var f = um(FIGURAS), l = um(LUGARES);
     // a ideia sai só em Haliti-Paresi: a figura e o lugar; o professor pode ler o problema sorteado em voz alta
     var txt = f.p + " · " + l[0];
-    var pr = document.getElementById("problema-sorteado"); if (pr) pr.textContent = "👩‍🏫 " + f.pt + " " + l[1] + " que " + um(problemas) + ".";
+    var pr = document.getElementById("problema-sorteado"); if (pr) pr.textContent = f.pt + " " + l[1] + " que " + um(problemas) + ".";
     var campo = document.querySelector('[data-campo="conto-ideia"]');
     campo.value = txt; campo.dispatchEvent(new Event("input"));
     Folha.salvar("conto-fig1", f.img);

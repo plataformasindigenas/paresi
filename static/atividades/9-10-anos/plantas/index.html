@@ -94,9 +94,9 @@
     <div class="barra">
       <p style="margin:0;font-weight:800" data-i18n="plantas.passo2">2. Leia e preencha a ficha</p>
       <div class="acoes-folha">
-        <button type="button" class="btn principal" data-acao="imprimir" aria-label="Imprimir o que escrevi" title="Imprimir o que escrevi">🖨 ✎</button>
-        <button type="button" class="btn" data-acao="imprimir-branco" aria-label="Imprimir folha em branco" title="Imprimir folha em branco">🖨 ☐</button>
-        <button type="button" class="btn" data-acao="limpar" aria-label="Apagar" title="Apagar">✕</button>
+        <button type="button" class="btn principal" data-acao="imprimir" aria-label="Imprimir o que escrevi" title="Imprimir o que escrevi">🖨 ✎ Imprimir o que escrevi</button>
+        <button type="button" class="btn" data-acao="imprimir-branco" aria-label="Imprimir folha em branco" title="Imprimir folha em branco">🖨 ☐ Imprimir folha em branco</button>
+        <button type="button" class="btn" data-acao="limpar" aria-label="Apagar" title="Apagar">✕ Apagar</button>
       </div>
     </div>
 
@@ -212,7 +212,7 @@
     $("credito-foto").textContent = "Foto: " + p.c;
     $("leitura").hidden = !p.texto;
     $("texto-bor").textContent = p.texto;
-    $("fonte-texto").textContent = p.texto ? "👩‍🏫 Tradução (para a professora ou o professor): " + p.textoPt :
+    $("fonte-texto").textContent = p.texto ? "Em português: " + p.textoPt :
       "Esta planta não tem texto aqui. Converse com alguém mais velho e escreva o que aprendeu.";
     montarFicha(p);
     marcarBotoes();

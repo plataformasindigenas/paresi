@@ -107,7 +107,7 @@
       som.play().catch(() => {});
     }
     const ultima = pos === rodada.length - 1;
-    palco.querySelector(".acoes").innerHTML = `<button type="button" class="btn principal" aria-label="${ultima ? "Ver resultado" : "Próxima"}">${ultima ? "★" : "→"}</button>`;
+    palco.querySelector(".acoes").innerHTML = `<button type="button" class="btn principal" aria-label="${ultima ? "Ver resultado" : "Próxima"}">${ultima ? "★ Ver resultado" : "→ Próxima"}</button>`;
     const prox = palco.querySelector(".acoes .btn");
     prox.focus();
     prox.onclick = () => { if (ultima) fim(); else { pos++; mostraPergunta(); } };
@@ -121,7 +121,7 @@
       <h2>${a} / ${n}</h2><p class="so-professor">Acertos na primeira tentativa.</p>
       <div class="opcoes" style="max-width:520px;margin:0 auto 18px">${rodada.map(r =>
         `<div class="opcao" style="cursor:default">${azulejos(r.item.palavra, true)} <span class="pt so-professor" style="font-size:16px;color:var(--cinza)">${r.item.pt}</span></div>`).join("")}</div>
-      <button type="button" class="btn principal" id="denovo" aria-label="Jogar de novo">↻</button>
+      <button type="button" class="btn principal" id="denovo" aria-label="Jogar de novo">↻ Jogar de novo</button>
     </div>`;
     $("#denovo").onclick = novaRodada;
   }

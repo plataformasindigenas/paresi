@@ -48,8 +48,8 @@
       <div id="opcoes" class="opcoes-cor"></div>
       <p id="retorno" aria-live="polite"></p>
       <div class="acoes">
-        <button type="button" class="btn" id="reiniciar" aria-label="Reiniciar">↺</button>
-        <button type="button" class="btn principal" id="proxima" disabled aria-label="Próxima">→</button>
+        <button type="button" class="btn" id="reiniciar" aria-label="Reiniciar">↺ Reiniciar</button>
+        <button type="button" class="btn principal" id="proxima" disabled aria-label="Próxima">→ Próxima</button>
       </div>
     </div>
   </div>
@@ -58,7 +58,7 @@
     <h2>★</h2>
     <p id="resultado" aria-live="polite"></p>
     <div class="acoes" style="justify-content:center">
-      <button type="button" class="btn principal" id="denovo" aria-label="Jogar novamente">↻</button>
+      <button type="button" class="btn principal" id="denovo" aria-label="Jogar novamente">↻ Jogar novamente</button>
       <button type="button" class="btn" onclick="window.print()">Imprimir ficha para pintar</button>
     </div>
   </div>
@@ -98,7 +98,7 @@
     $("amostra").setAttribute("aria-label", q[1]);
     $("retorno").textContent = "";
     $("proxima").disabled = true;
-    $("proxima").textContent = n === perguntas.length - 1 ? "★" : "→";
+    $("proxima").textContent = n === perguntas.length - 1 ? "★ Ver resultado" : "→ Próxima";
     var outras = embaralhar(palavras.filter(function (p) { return p !== q[0]; })).slice(0, 3);
     $("opcoes").innerHTML = "";
     embaralhar([q[0]].concat(outras)).forEach(function (p) {
