@@ -28,7 +28,7 @@ window.PLANTAS = [
   "p": "ahite",
   "pt": "urucum",
   "img": "../../../atividades/img/ahite.jpg",
-  "c": "Foto do acervo da Plataforma Enawenê-Nawê (urucum, ahete)",
+  "c": "acervo da Plataforma Enawenê-Nawê (urucum, ahete)",
   "texto": "",
   "textoPt": "",
   "dic": true
@@ -58,7 +58,7 @@ window.PLANTAS = [
   "p": "kani",
   "pt": "pequi",
   "img": "../../../atividades/img/kani.jpg",
-  "c": "Foto do acervo da Plataforma Enawenê-Nawê (pequi, kolowali)",
+  "c": "acervo da Plataforma Enawenê-Nawê (pequi, kolowali)",
   "texto": "",
   "textoPt": "",
   "dic": true
@@ -68,7 +68,7 @@ window.PLANTAS = [
   "p": "konaho",
   "pt": "cará",
   "img": "../../../atividades/img/konaho.jpg",
-  "c": "Foto do acervo da Plataforma Enawenê-Nawê (cará, hakali)",
+  "c": "acervo da Plataforma Enawenê-Nawê (cará, hakali)",
   "texto": "",
   "textoPt": "",
   "dic": true
@@ -88,7 +88,7 @@ window.PLANTAS = [
   "p": "kono",
   "pt": "algodão",
   "img": "../../../atividades/img/kono.jpg",
-  "c": "Foto do acervo da Plataforma Boe Eno Moto (algodão)",
+  "c": "acervo da Plataforma Boe Eno Moto (algodão)",
   "texto": "",
   "textoPt": "",
   "dic": true
@@ -98,7 +98,7 @@ window.PLANTAS = [
   "p": "komata",
   "pt": "feijão",
   "img": "../../../atividades/img/komata.jpg",
-  "c": "Ilustração botânica do acervo da Plataforma Enawenê-Nawê (feijão-de-corda, kowatairo)",
+  "c": "ilustração botânica do acervo da Plataforma Enawenê-Nawê (feijão-de-corda, kowatairo)",
   "texto": "",
   "textoPt": "",
   "dic": true
