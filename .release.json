@@ -1,0 +1,16 @@
+{
+  "project": "paresi",
+  "terradoc_version": "0.24.0",
+  "source_commit": "ad21b0db81c707da6a22703dc9596761a53b9bc1",
+  "source_ref": "bilingue",
+  "files": 567,
+  "bytes": 8270988,
+  "modules": {
+    "dictionary": 106,
+    "fauna": 15,
+    "ethnobotany": 11,
+    "encyclopedia": 3,
+    "bibliography": 8
+  },
+  "owned_by_terradoc": true
+}

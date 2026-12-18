@@ -1,0 +1,4 @@
+/* Atividades Haliti-Paresi — páginas bilíngues.
+ * As crianças falam Haliti-Paresi e português: o português (classe so-professor) fica sempre à vista.
+ * O professor.js põe a classe "professor" no corpo da página; sem JavaScript, o português também aparece. */
+.so-professor.pt-professor { color: #675D4E; font-style: italic; }
