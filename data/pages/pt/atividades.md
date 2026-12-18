@@ -20,7 +20,7 @@ e embaixo há uma linha livre para a criança fazer sozinha.
 - **Pinte e escreva**: 31 desenhos para pintar na tela ou no papel; a primeira letra do nome já vem escrita.
 - **Desenhe e escreva**: para cada letra, a criança desenha uma coisa cujo nome em Haliti-Paresi tem a letra e escreve o nome.
 - **Alfabeto para cobrir e pintar**: a letra grande e a pequena, uma palavra e um desenho para pintar em cada letra.
-- **Números para cobrir e contar**: de 1 a 10, com *hatita*, *hinama*, *hanama*, *zalakakoa*, *hakahe* e *hinama kahe* da gramática (de 6 a 9, em português, como se diz no dia a dia).
+- **Números para cobrir e contar**: de 1 a 5, com *hatita*, *hinama*, *hanama*, *zalakakoa* e *hakahe*, do dicionário da plataforma.
 - **Formas para cobrir e desenhar**: círculo, quadrado, triângulo, retângulo e oval, com exemplos como *kamae* (sol) e *etseti* (ovo).
 - **Natyo · Eu sou assim**: ficha para escrever o nome, a escola, a professora ou o professor, a mãe (*ama*) e o pai (*aba*), e desenhar a si mesmo.
 
@@ -40,14 +40,14 @@ Treze atividades com as letras usadas nas atividades (a b e f h i k l m n o r s 
 - **Cores**: veja a cor e escolha a palavra; ficha para imprimir e pintar.
 - **Palavras cruzadas** e **caça-palavras**: natureza e animais, corpo e cores, com figuras como pistas.
 - **Caderno de exercícios**: treze exercícios com desenhos (escreva o nome, marque a correta, circule, ligue, enumere, complete as vogais, as consoantes e os pedaços, conte as letras, escreva em Haliti-Paresi, desenhe, caça-palavras por tema e folha de revisão), com gabarito.
-- **Palavras opostas**: nove pares de sentido contrário (grande e pequeno, dia e noite, branco e preto…), com jogos, fotos de bichos e memória para recortar.
+- **Palavras opostas**: oito pares de sentido contrário (grande e pequeno, dia e noite, branco e preto…), com jogos, fotos de bichos e memória para recortar.
 - **Caderno de palavras**: as palavras por tema, em Haliti-Paresi e em português, com desenho, para consultar ou imprimir.
 
 [**Abrir a pasta Crianças de 7 a 8 anos** →](../atividades/7-8-anos/index.html)
 
 ## Crianças de 9 e 10 anos
 
-Oito atividades de **escrita, leitura e conversa**, com um banco de palavras em Haliti-Paresi em todas as folhas.
+Sete atividades de **escrita, leitura e conversa**, com um banco de palavras em Haliti-Paresi em todas as folhas.
 Funcionam na tela (o texto fica guardado no aparelho) e podem ser **impressas em A4**, em branco para escrever à mão ou com o que foi digitado:
 
 - **Contos, quadrinhos e diário**: conto com começo, meio e fim, história em quatro quadros e página de diário.
@@ -57,7 +57,6 @@ Funcionam na tela (o texto fica guardado no aparelho) e podem ser **impressas em
 - **Cartas, poemas e acrósticos**: carta com envelope, poema dos sentidos e acrósticos.
 - **Fichas de plantas**: nome em Haliti-Paresi, conversa com alguém mais velho e ficha para preencher.
 - **Palavras e frases das plantas**: completar, reconhecer pela foto, montar frases ditas pela professora ou pelo professor e escrever.
-- **Sinônimos e nomes parecidos**: palavras de mesmo sentido tiradas da gramática e um bicho com dois nomes, para investigar com as pessoas mais velhas.
 
 [**Abrir a pasta Crianças de 9 e 10 anos** →](../atividades/9-10-anos/index.html)
 

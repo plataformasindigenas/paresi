@@ -28,6 +28,14 @@ with open(os.path.join(RAIZ, "data", "atividades-palavras.tsv"), encoding="utf-8
         PAL[N(r["palavra"]).lower()] = r
 
 
+# Só palavras do acervo da plataforma: toda palavra da lista precisa estar no dicionário (data/dictionary.tsv).
+with open(os.path.join(RAIZ, "data", "dictionary.tsv"), encoding="utf-8") as f:
+    DIC = {N(r["entry"]).lower() for r in csv.DictReader(f, delimiter="\t")}
+_fora = [p for p in PAL if p not in DIC]
+if _fora:
+    raise SystemExit(f"palavras fora do dicionário da plataforma: {_fora}")
+
+
 def pal(p):
     if p not in PAL:
         raise SystemExit(f"não está em data/atividades-palavras.tsv: {p}")
@@ -55,14 +63,10 @@ ALFABETO = [
 ]
 
 # ---------------------------------------------------------------- números de 1 a 10 (5 e 6 anos)
-# Brandão (2014): 1 a 4 na p. 104 (Tabela 22); cinco (“uma mão”) e dez (“duas mãos”) na p. 106 (Tabela 23).
-# De 6 a 9 a gramática só dá a forma composta (“uma mão e N dedos”) e diz que no dia a dia se usam
-# os números em português (pp. 104 e 107): o nome fica em português, para os professores completarem.
-# (número, palavra da lista ou None, nome em português, desenho para contar: um objeto só por desenho)
+# Só os números que estão no dicionário da plataforma (data/dictionary.tsv): 1 a 5, de Brandão (2014),
+# pp. 104 e 106. (número, palavra, nome em português, desenho para contar: um objeto só por desenho)
 NUMEROS = [(1, "hatita", "um", "awo"), (2, "hinama", "dois", "boloko"), (3, "hanama", "três", "kawalo"),
-           (4, "zalakakoa", "quatro", "onore"), (5, "hakahe", "cinco", "etseti"), (6, None, "seis", "koho"),
-           (7, None, "sete", "matalo"), (8, None, "oito", "tsehali"), (9, None, "nove", "iyeti"),
-           (10, "hinama kahe", "dez", "kozeto")]
+           (4, "zalakakoa", "quatro", "onore"), (5, "hakahe", "cinco", "etseti")]
 
 # ---------------------------------------------------------------- formas (5 e 6 anos)
 # A gramática não tem nomes para as formas: ficam em português. Exemplos: coisas com nome na lista
@@ -87,7 +91,7 @@ GRUPOS = [
 # (palavra, emoji) × (palavra, emoji); o português vem da lista de palavras
 OPOSTOS = [
     (("kalore", "🐘"), ("kirane", "🐜")), (("ferakoa", "☀️"), ("makiya", "🌙")), (("iyoma", "⚪"), ("kiya", "⚫")),
-    (("kafaka", "⬅️"), ("makani", "➡️")), (("tseko", "🏔️"), ("haliya", "🤝")), (("ena", "👨"), ("ohiro", "👩")),
+    (("kafaka", "⬅️"), ("makani", "➡️")), (("ena", "👨"), ("ohiro", "👩")),
     (("zoimahaliti", "👦"), ("zoimahaloti", "👧")), (("aba", "👨‍👧"), ("ama", "👩‍👧")), (("atyotyo", "👴"), ("abe", "👵")),
 ]
 # fotos para grande × pequeno e branco × preto (palavras com foto na lista)
@@ -96,13 +100,10 @@ FAUNA_BRANCO_PRETO = [("onore", "mahiye")]
 
 # ---------------------------------------------------------------- sinônimos (9 e 10 anos)
 # pares com o mesmo sentido na gramática; as diferenças de uso são para a criança investigar
-SINONIMOS = [
-    ("cinco", "hakahe", "halakoa kahiti"), ("dez", "hinama kahe", "mainikere kahiti"),
-    ("este, esta", "eze", "eye"), ("não", "maiha", "maitsa"),
-]
+# O dicionário da plataforma ainda não tem sinônimos: a atividade Sinônimos fica de fora por enquanto.
+SINONIMOS = []
 # bicho com dois nomes: (palavra com foto, nome 1, nome 2, o que diz a gramática)
-DOIS_NOMES = [("ahoza", "wazolo", "txowaware",
-               "Brandão 2014: ahoza = lobo (p. 37); wazolo = lobo (p. 223); “o outro nome do lobo é txowaware” (p. 326)")]
+DOIS_NOMES = []
 NOTAS = {
     "cores": "Na língua as cores são verbos; aqui vai a raiz (Brandão 2014).",
     "corpo": "Partes do corpo têm dono; aqui vai a forma sem dono (-ti), como na gramática.",

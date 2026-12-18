@@ -505,16 +505,6 @@ window.CADERNO_GLOSSARIO = [
     "palavra": "takoira",
     "pt": "galinha",
     "audio": ""
-   },
-   {
-    "palavra": "wazolo",
-    "pt": "lobo-guará",
-    "audio": ""
-   },
-   {
-    "palavra": "txowaware",
-    "pt": "lobo-guará",
-    "audio": ""
    }
   ]
  },
@@ -920,21 +910,6 @@ window.CADERNO_GLOSSARIO = [
     "palavra": "hakahe",
     "pt": "cinco",
     "audio": ""
-   },
-   {
-    "palavra": "halakoa kahiti",
-    "pt": "cinco",
-    "audio": ""
-   },
-   {
-    "palavra": "hinama kahe",
-    "pt": "dez",
-    "audio": ""
-   },
-   {
-    "palavra": "mainikere kahiti",
-    "pt": "dez",
-    "audio": ""
    }
   ]
  },
@@ -1056,43 +1031,12 @@ window.CADERNO_GLOSSARIO = [
     "palavra": "kirane",
     "pt": "pequeno",
     "audio": ""
-   },
-   {
-    "palavra": "tseko",
-    "pt": "longe",
-    "audio": ""
-   },
-   {
-    "palavra": "haliya",
-    "pt": "perto",
-    "audio": ""
    }
   ]
  },
  {
   "grupo": "Outras palavras",
-  "palavras": [
-   {
-    "palavra": "eze",
-    "pt": "este, esta",
-    "audio": ""
-   },
-   {
-    "palavra": "eye",
-    "pt": "este, esta",
-    "audio": ""
-   },
-   {
-    "palavra": "maiha",
-    "pt": "não",
-    "audio": ""
-   },
-   {
-    "palavra": "maitsa",
-    "pt": "não",
-    "audio": ""
-   }
-  ]
+  "palavras": []
  }
 ];
 window.CADERNO_OPOSTOS = [
@@ -1154,20 +1098,6 @@ window.CADERNO_OPOSTOS = [
  ],
  [
   {
-   "palavra": "tseko",
-   "pt": "longe",
-   "emoji": "🏔️",
-   "audio": ""
-  },
-  {
-   "palavra": "haliya",
-   "pt": "perto",
-   "emoji": "🤝",
-   "audio": ""
-  }
- ],
- [
-  {
    "palavra": "ena",
    "pt": "homem",
    "emoji": "👨",
@@ -1223,68 +1153,7 @@ window.CADERNO_OPOSTOS = [
   }
  ]
 ];
-window.CADERNO_SINONIMOS = [
- {
-  "sentido": "cinco",
-  "palavras": [
-   {
-    "palavra": "hakahe",
-    "pt": "cinco (p. 106)",
-    "audio": ""
-   },
-   {
-    "palavra": "halakoa kahiti",
-    "pt": "cinco (p. 106)",
-    "audio": ""
-   }
-  ]
- },
- {
-  "sentido": "dez",
-  "palavras": [
-   {
-    "palavra": "hinama kahe",
-    "pt": "dez (p. 106)",
-    "audio": ""
-   },
-   {
-    "palavra": "mainikere kahiti",
-    "pt": "dez (p. 106)",
-    "audio": ""
-   }
-  ]
- },
- {
-  "sentido": "este, esta",
-  "palavras": [
-   {
-    "palavra": "eze",
-    "pt": "este, esta (p. 90)",
-    "audio": ""
-   },
-   {
-    "palavra": "eye",
-    "pt": "este, esta (p. 90)",
-    "audio": ""
-   }
-  ]
- },
- {
-  "sentido": "não",
-  "palavras": [
-   {
-    "palavra": "maiha",
-    "pt": "não (p. 347)",
-    "audio": ""
-   },
-   {
-    "palavra": "maitsa",
-    "pt": "não (p. 347)",
-    "audio": ""
-   }
-  ]
- }
-];
+window.CADERNO_SINONIMOS = [];
 window.CADERNO_FAUNA_OPOSTOS = {
  "grande_pequeno": [
   [
@@ -1371,20 +1240,7 @@ window.CADERNO_FAUNA_OPOSTOS = {
   ]
  ]
 };
-window.CADERNO_FAUNA_DOIS_NOMES = [
- {
-  "palavra": "wazolo",
-  "pt": "lobo-guará",
-  "img": "img/ahoza.jpg",
-  "credito": "Whaldener Endo, CC0, via Wikimedia Commons (foto Lobo Guará usada na Plataforma Boe Eno Moto)",
-  "audio": "",
-  "nomes": [
-   "wazolo",
-   "txowaware"
-  ],
-  "dicionario": "Brandão 2014: ahoza = lobo (p. 37); wazolo = lobo (p. 223); “o outro nome do lobo é txowaware” (p. 326)"
- }
-];
+window.CADERNO_FAUNA_DOIS_NOMES = [];
 window.CADERNO_NUMEROS = [
  {
   "n": 1,
@@ -1430,51 +1286,6 @@ window.CADERNO_NUMEROS = [
   "desenho": "etseti",
   "desenhoPt": "ovo",
   "contorno": "caderno/contornos/etseti.png"
- },
- {
-  "n": 6,
-  "palavra": "seis",
-  "pt": "seis",
-  "emPortugues": true,
-  "desenho": "koho",
-  "desenhoPt": "cesto",
-  "contorno": "caderno/contornos/koho.png"
- },
- {
-  "n": 7,
-  "palavra": "sete",
-  "pt": "sete",
-  "emPortugues": true,
-  "desenho": "matalo",
-  "desenhoPt": "panela",
-  "contorno": "caderno/contornos/matalo.png"
- },
- {
-  "n": 8,
-  "palavra": "oito",
-  "pt": "oito",
-  "emPortugues": true,
-  "desenho": "tsehali",
-  "desenhoPt": "pedra",
-  "contorno": "caderno/contornos/tsehali.png"
- },
- {
-  "n": 9,
-  "palavra": "nove",
-  "pt": "nove",
-  "emPortugues": true,
-  "desenho": "iyeti",
-  "desenhoPt": "flor",
-  "contorno": "caderno/contornos/iyeti.png"
- },
- {
-  "n": 10,
-  "palavra": "hinama kahe",
-  "pt": "dez",
-  "emPortugues": false,
-  "desenho": "kozeto",
-  "desenhoPt": "milho",
-  "contorno": "caderno/contornos/kozeto.png"
  }
 ];
 window.CADERNO_FORMAS = [

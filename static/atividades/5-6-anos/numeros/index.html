@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Números para cobrir e contar · Atividades · Haliti-Paresi</title>
-<meta name="description" content="Os números de 1 a 10 com o nome em Haliti-Paresi (de 6 a 9, em português): cobrir o número com traço contínuo, escrever sozinho na linha de baixo e contar os desenhos. Na tela e em folhas A4.">
+<meta name="description" content="Os números de 1 a 5 com o nome em Haliti-Paresi: cobrir o número com traço contínuo, escrever sozinho na linha de baixo e contar os desenhos. Na tela e em folhas A4.">
 <link rel="icon" href="../../../images/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../../vogais-consoantes/atividades.css">
 <link rel="stylesheet" href="../../caderno/caderno.css?v=4">
@@ -45,16 +45,16 @@
 </header>
 <main>
   <div class="barra">
-    <div class="numeros" id="numeros" aria-label="Números de 1 a 10"></div>
+    <div class="numeros" id="numeros" aria-label="Números de 1 a 5"></div>
     <div class="acoes">
       <button class="btn" id="imp1" type="button">🖨 Este número</button>
-      <button class="btn principal" id="impTudo" type="button">🖨 De 1 a 10 (4 folhas)</button>
+      <button class="btn principal" id="impTudo" type="button">🖨 De 1 a 5 (2 folhas)</button>
     </div>
   </div>
   <section class="cartao-ativ" id="cartao"></section>
-  <p class="nota">Os números de 1 a 5 e o 10 vêm da gramática de Ana Paula Brandão (2014): <i>hatita</i> (um), <i>hinama</i> (dois), <i>hanama</i> (três) e <i>zalakakoa</i> (quatro), na p. 104;
-  <i>hakahe</i> (cinco, “uma mão”) e <i>hinama kahe</i> (dez, “duas mãos”), na p. 106. A gramática conta que de 6 a 9 os números se formam com “mão” e “dedos” e que, no dia a dia,
-  muitas vezes se usam os números em português, sobretudo acima de quatro (pp. 104–107). Por isso, de 6 a 9 o nome aparece em português: as professoras e os professores Haliti-Paresi podem escrever depois a forma que usam.
+  <p class="nota">Os números de 1 a 5 são os que estão no dicionário da Plataforma Haliti-Paresi, tirados da gramática de Ana Paula Brandão (2014):
+  <i>hatita</i> (um), <i>hinama</i> (dois), <i>hanama</i> (três) e <i>zalakakoa</i> (quatro), na p. 104, e <i>hakahe</i> (cinco, “uma mão”), na p. 106.
+  Os números maiores entram quando estiverem no acervo da plataforma. Tudo ainda será conferido por professoras e professores Haliti-Paresi.
   Os desenhos para contar são os desenhos da plataforma, em contorno para pintar. Os números para cobrir têm traço contínuo, e embaixo há uma linha livre para a criança escrever sozinha.</p>
 </main>
 <footer class="rodape">Plataforma Haliti-Paresi · uso educativo, distribuição gratuita.</footer>
@@ -120,7 +120,7 @@
   };
   const instr = 'Pinte o número grande, conte e pinte os desenhos e escreva quantos são no quadrinho. Cubra os números cinza e escreva o número sozinho na linha de baixo.';
   C.$('#imp1').onclick = () => C.imprimir([C.folha('Números · ' + N[atual].n, instr, bloco(N[atual]))]);
-  C.$('#impTudo').onclick = () => { const f = []; for (let i = 0; i < N.length; i += 3) f.push(C.folha('Números de 1 a 10', instr, N.slice(i, i + 3).map(bloco).join(''))); C.imprimir(f); };
+  C.$('#impTudo').onclick = () => { const f = []; for (let i = 0; i < N.length; i += 3) f.push(C.folha('Números de 1 a 5', instr, N.slice(i, i + 3).map(bloco).join(''))); C.imprimir(f); };
   mostra(0);
 })();
 </script>
