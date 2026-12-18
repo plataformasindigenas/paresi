@@ -1,0 +1,16 @@
+{
+  "project": "paresi",
+  "terradoc_version": "0.24.0",
+  "source_commit": "b90b6881dd616fc1438fd6577666748ffd520c95",
+  "source_ref": "credito-fotos",
+  "files": 595,
+  "bytes": 9494672,
+  "modules": {
+    "dictionary": 106,
+    "fauna": 15,
+    "ethnobotany": 11,
+    "encyclopedia": 3,
+    "bibliography": 8
+  },
+  "owned_by_terradoc": true
+}
