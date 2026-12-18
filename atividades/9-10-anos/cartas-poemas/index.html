@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cartas, poemas e acrósticos · Crianças de 9 e 10 anos · Haliti-Paresi</title>
+<meta name="description" content="Escrever uma carta para alguém, um poema ou um acróstico com palavras em Haliti-Paresi. Na tela ou impresso.">
+<link rel="icon" href="../../../images/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../vogais-consoantes/atividades.css">
+<link rel="stylesheet" href="../comum/folha.css?v=2">
+<style>
+  .carta-topo { display: flex; justify-content: flex-end; }
+  .carta-topo div { width: min(340px, 100%); }
+  .envelope { border: 2.5px solid var(--texto); border-radius: 10px; padding: 16px 18px; display: grid; grid-template-columns: 1fr 1fr; gap: 24px; min-height: 180px; position: relative; }
+  .envelope .selo { position: absolute; right: 14px; top: 14px; width: 62px; height: 74px; border: 2px dashed #B7B3A3; border-radius: 4px; display: grid; place-items: center; font-size: 12px; color: #A3A08F; }
+  .envelope .para { grid-column: 2; padding-top: 70px; }
+  .sugestoes { display: flex; flex-wrap: wrap; gap: 6px; margin: 4px 0 12px; }
+  .sugestoes button { font: inherit; font-size: 15px; border: 2px solid #E2D7BC; background: #fff; border-radius: 999px; padding: 3px 12px; cursor: pointer; }
+  .sugestoes button:hover, .sugestoes button:focus-visible { border-color: var(--pena); }
+  .acro-palavra { display: flex; gap: 10px; align-items: end; flex-wrap: wrap; }
+  .acro-palavra input { max-width: 340px; text-transform: uppercase; letter-spacing: .12em; }
+  .acro { display: grid; gap: 4px; margin-top: 10px; }
+  .acro-linha { display: grid; grid-template-columns: 54px 1fr; gap: 10px; align-items: end; }
+  .acro-letra { width: 54px; height: 54px; border-radius: 10px; background: var(--urucum); color: #fff; display: grid; place-items: center; font: 900 32px/1 Georgia, serif; text-transform: uppercase; }
+  .acro-letra.vazia { background: transparent; border: 2.5px solid var(--texto); }
+  .acro-linha .campo { --l: 1; font-size: 20px; }
+  @media print {
+    .acro-letra { width: 13mm; height: 13mm; font-size: 20pt; }
+    .acro-linha { grid-template-columns: 13mm 1fr; gap: 3mm; }
+    .acro-linha .campo { font-size: 13pt; }
+    .envelope { min-height: 80mm; }
+  }
+</style>
+<link rel="stylesheet" href="../../comum/professor.css?v=1">
+<script src="../../comum/instrucoes.js?v=1"></script>
+<script src="../../comum/professor.js?v=1"></script>
+</head>
+<body>
+<header class="topo">
+  <a class="volta" href="../index.html">← Crianças de 9 e 10 anos</a>
+  <p class="olho so-professor">ESCREVER PARA ALGUÉM</p>
+  <h1 data-i18n="cartas-poemas.titulo">Cartas, poemas e acrósticos</h1>
+  <p class="so-professor">Escreva uma carta, um poema ou um acróstico. Use palavras em Haliti-Paresi do banco de palavras.</p>
+  <div class="faixa"></div>
+</header>
+<main>
+  <div class="barra">
+    <div class="abas" role="group" aria-label="O que vou escrever">
+      <button data-i18n="cartas-poemas.aba.carta" type="button" data-aba="carta" data-titulo="Minha carta">Carta</button>
+      <button data-i18n="cartas-poemas.aba.poema" type="button" data-aba="poema" data-titulo="Meu poema">Poema</button>
+      <button data-i18n="cartas-poemas.aba.acrostico" type="button" data-aba="acrostico" data-titulo="Meu acróstico">Acróstico</button>
+    </div>
+    <div class="acoes-folha">
+      <button type="button" class="btn principal" data-acao="imprimir" aria-label="Imprimir o que escrevi" title="Imprimir o que escrevi">🖨 ✎ Imprimir o que escrevi</button>
+      <button type="button" class="btn" data-acao="imprimir-branco" aria-label="Imprimir folha em branco" title="Imprimir folha em branco">🖨 ☐ Imprimir folha em branco</button>
+      <button type="button" class="btn" data-acao="limpar" aria-label="Apagar" title="Apagar">✕ Apagar</button>
+    </div>
+  </div>
+
+  <article class="folha">
+    <div class="folha-topo"><div><h2 data-titulo-aba>Minha carta</h2><p class="sub so-professor">Haliti-Paresi · Crianças de 9 e 10 anos</p></div></div>
+    <div class="identifica">
+      <div><label for="nome">✎</label><input id="nome" class="linha" data-campo="nome"></div>
+      <div><label for="turma">👥</label><input id="turma" class="linha" data-campo="turma"></div>
+      <div><label for="data">📅</label><input id="data" class="linha" data-campo="data"></div>
+    </div>
+    <div class="faixa"></div>
+
+    <!-- CARTA -->
+    <section data-painel="carta">
+      <div class="nao-imprime"><span class="rotulo" data-i18n="cartas-poemas.rotulo.para-quem-escrever">Para quem escrever?</span>
+        <div class="sugestoes" data-para>
+          <button type="button">Para a minha avó ou o meu avô</button>
+          <button type="button">Para um amigo de outra aldeia</button>
+          <button type="button">Para a professora ou o professor</button>
+          <button type="button">Para mim, daqui a 10 anos</button>
+          <button type="button">Para um animal da mata</button>
+        </div>
+      </div>
+      <div class="carta-topo bloco"><div><span class="rotulo" data-i18n="cartas-poemas.rotulo.lugar-e-data">Lugar e data</span><input class="linha" data-campo="c-lugar" placeholder="Aldeia…, dia… de… de…"></div></div>
+      <div class="bloco"><span class="rotulo" data-i18n="cartas-poemas.rotulo.saudacao">Saudação</span><input class="linha titulo" data-campo="c-saudacao" placeholder="Querida…, / Querido…,"></div>
+      <div data-banco="Pessoas,Natureza,Ações,Para dizer"></div>
+      <div class="bloco"><span class="rotulo" data-i18n="cartas-poemas.rotulo.a-carta">A carta</span><p class="ajuda" data-i18n="cartas-poemas.ajuda.conte-uma-novidade-faca">Conte uma novidade, faça uma pergunta e diga algo bonito para quem vai ler.</p>
+        <div class="campo" style="--l:10" data-campo="c-corpo"></div></div>
+      <div class="bloco duas">
+        <div><span class="rotulo" data-i18n="cartas-poemas.rotulo.despedida">Despedida</span><input class="linha" data-campo="c-despedida" placeholder="Um abraço, / Com carinho,"></div>
+        <div><span class="rotulo" data-i18n="cartas-poemas.rotulo.assinatura">Assinatura</span><input class="linha" data-campo="c-assinatura"></div>
+      </div>
+      <div class="bloco quebra"><span class="rotulo" data-i18n="cartas-poemas.rotulo.envelope-recorte-dobre-e">Envelope (recorte, dobre e cole)</span>
+        <div class="envelope">
+          <div><span class="rotulo" data-i18n="cartas-poemas.rotulo.remetente-quem-envia">Remetente (quem envia)</span><div class="campo" style="--l:3" data-campo="c-remetente"></div></div>
+          <div class="selo">selo</div>
+          <div class="para"><span class="rotulo" data-i18n="cartas-poemas.rotulo.destinatario-para-quem-vai">Destinatário (para quem vai)</span><div class="campo" style="--l:3" data-campo="c-destinatario"></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- POEMA -->
+    <section data-painel="poema" hidden>
+      <p class="instrucao" data-i18n="cartas-poemas.instrucao.escreva-um-poema-sobre">Escreva um poema sobre algo de que você gosta: o rio, a floresta, a família, um animal. Escreva em Haliti-Paresi.</p>
+      <div class="bloco"><span class="rotulo" data-i18n="cartas-poemas.rotulo.titulo">Título</span><input class="linha titulo" data-campo="p-titulo"></div>
+      <div data-banco="Natureza,Pessoas,Ações,Para dizer"></div>
+      <p class="ajuda" data-i18n="cartas-poemas.ajuda.dica-comece-cada-estrofe">Dica: comece cada estrofe com <b>Eu vejo…</b>, <b>Eu ouço…</b>, <b>Eu sinto…</b> e <b>Eu gosto…</b></p>
+      <div class="bloco duas">
+        <div><span class="rotulo" data-i18n="cartas-poemas.rotulo.estrofe-1">Estrofe 1</span><div class="campo" style="--l:4" data-campo="p-e1" data-dica="Eu vejo…"></div></div>
+        <div><span class="rotulo" data-i18n="cartas-poemas.rotulo.estrofe-2">Estrofe 2</span><div class="campo" style="--l:4" data-campo="p-e2" data-dica="Eu ouço…"></div></div>
+      </div>
+      <div class="bloco duas">
+        <div><span class="rotulo" data-i18n="cartas-poemas.rotulo.estrofe-3">Estrofe 3</span><div class="campo" style="--l:4" data-campo="p-e3" data-dica="Eu sinto…"></div></div>
+        <div><span class="rotulo" data-i18n="cartas-poemas.rotulo.estrofe-4">Estrofe 4</span><div class="campo" style="--l:4" data-campo="p-e4" data-dica="Eu gosto…"></div></div>
+      </div>
+      <div class="bloco"><span class="rotulo" data-i18n="cartas-poemas.rotulo.palavras-que-rimam-no">Palavras que rimam no meu poema</span><input class="linha" data-campo="p-rimas"></div>
+      <div class="bloco"><span class="rotulo" data-i18n="cartas-poemas.rotulo.ilustracao">Ilustração</span><div class="caixa-desenho" style="min-height:160px">✎ <span class="so-professor">Desenhe aqui no papel depois de imprimir.</span></div></div>
+    </section>
+
+    <!-- ACRÓSTICO -->
+    <section data-painel="acrostico" hidden>
+      <p class="instrucao" data-i18n="cartas-poemas.instrucao.escreva-a-palavra-de">Escreva a palavra de cima para baixo. Em cada linha, escreva uma palavra ou frase que comece com aquela letra.</p>
+      <div class="acro-palavra nao-imprime">
+        <div><span class="rotulo" data-i18n="cartas-poemas.rotulo.palavra-do-acrostico">Palavra do acróstico</span><input class="linha titulo" lang="pab" data-campo="a-palavra" maxlength="12" placeholder="seu nome ou uma palavra"></div>
+      </div>
+      <div class="nao-imprime"><span class="rotulo" style="margin-top:8px" data-i18n="cartas-poemas.rotulo.ideias-em-haliti-paresi">Ideias em Haliti-Paresi</span>
+        <div class="sugestoes" data-acro>
+          <button type="button" lang="pab" title="água">one</button>
+          <button type="button" lang="pab" title="mata">koloho</button>
+          <button type="button" lang="pab" title="estrela">zoretse</button>
+          <button type="button" lang="pab" title="onça">txini</button>
+          <button type="button" lang="pab" title="terra">waikohe</button>
+          <button type="button" lang="pab" title="casa">hati</button>
+          <button type="button" lang="pab" title="mãe">ama</button>
+        </div>
+      </div>
+      <p class="ajuda" data-i18n="cartas-poemas.ajuda.desafio-escreva-pelo-menos">Escreva o acróstico em Haliti-Paresi.</p>
+      <div class="acro" id="acro"></div>
+      <div data-banco style="margin-top:16px"></div>
+    </section>
+  </article>
+
+  <p class="dica-papel so-professor"><b>Para o papel:</b> a carta sai com um envelope na segunda folha. No acróstico, a folha em branco sai com oito quadrados para a criança escrever a própria palavra.</p>
+</main>
+<footer class="rodape">Plataforma Haliti-Paresi · uso educativo, distribuição gratuita. Palavras da gramática de Brandão (2014); grafias a conferir com professoras e professores Haliti-Paresi.</footer>
+<script src="../comum/palavras.js?v=2"></script>
+<script src="../comum/folha.js?v=2"></script>
+<script>
+(function () {
+  function escrever(id, v) { var c = document.querySelector('[data-campo="' + id + '"]'); c.value = v; c.dispatchEvent(new Event("input")); }
+  document.querySelectorAll("[data-para] button").forEach(function (b) {
+    b.addEventListener("click", function () {
+      var t = b.textContent;
+      // só a palavra em Haliti-Paresi, quando houver; a saudação a criança escreve na língua
+      escrever("c-saudacao", "");
+    });
+  });
+
+  var acro = document.getElementById("acro");
+  function montar(branco) {
+    var palavra = branco ? "" : (Folha.ler("a-palavra") || "").replace(/\s+/g, "");
+    var letras = palavra ? palavra.split("").slice(0, 12) : new Array(8).fill("");
+    acro.innerHTML = "";
+    letras.forEach(function (l, i) {
+      var linha = Folha.el("div", { "class": "acro-linha" });
+      linha.appendChild(Folha.el("span", { "class": "acro-letra" + (l ? "" : " vazia"), texto: l }));
+      var c = Folha.el("div", { "class": "campo", "data-campo": "a-" + i, "data-dica": l ? "Uma palavra ou frase com " + l.toUpperCase() + "…" : "" });
+      linha.appendChild(c);
+      acro.appendChild(linha);
+      Folha.prepararCampo(c);
+      if (branco) c.innerHTML = "";
+    });
+  }
+  Folha.aoMudar(function (id) { if (id === "a-palavra") montar(false); });
+  document.addEventListener("folha:branco", function (e) {
+    if (!document.querySelector('[data-painel="acrostico"]').hidden) montar(e.detail);
+  });
+  document.addEventListener("folha:limpa", function () { montar(false); });
+  document.querySelectorAll("[data-acro] button").forEach(function (b) { b.addEventListener("click", function () { escrever("a-palavra", b.textContent); }); });
+  montar(false);
+})();
+</script>
+</body>
+</html>

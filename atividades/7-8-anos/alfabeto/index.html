@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Alfabeto Haliti-Paresi · Alfabeto cantado · Haliti-Paresi</title>
+<meta name="description" content="Vídeo-atividade do alfabeto Haliti-Paresi: as 17 letras aparecem uma a uma, com música e uma palavra ilustrada para cada letra.">
+<link rel="icon" href="../../../images/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="alfabeto.css?v=1">
+<script src="alfabeto-dados.js?v=1"></script>
+<script defer src="alfabeto.js?v=1"></script>
+<link rel="stylesheet" href="../../comum/professor.css?v=1">
+<script src="../../comum/instrucoes.js?v=1"></script>
+<script src="../../comum/professor.js?v=1"></script>
+</head>
+<body>
+<main>
+  <a class="return" href="../">← Crianças de 7 a 8 anos</a>
+  <p class="eyebrow so-professor">ALFABETO · HALITI-PARESI</p>
+  <h1 data-i18n="alfabeto.titulo">Alfabeto Haliti-Paresi</h1>
+  <p class="lead so-professor">As letras da escrita usada nas atividades aparecem uma a uma, com música e uma palavra ilustrada para cada letra. Aperte <b>▶</b> e cante junto.</p>
+
+  <section class="player" aria-label="Vídeo do alfabeto Haliti-Paresi">
+    <div class="stage" id="stage" aria-live="polite">
+      <div class="band" aria-hidden="true"></div>
+
+      <div class="scene intro" id="intro">
+        <h2 class="title">Alfabeto <span>Haliti-Paresi</span></h2>
+        <div class="title-letters" id="titleLetters" aria-hidden="true"></div>
+      </div>
+
+      <div class="scene letter-scene" id="letterScene">
+        <div class="big-letter" id="bigLetter"><span class="upper" id="upper">A</span><span class="lower" id="lower">a</span></div>
+        <figure class="word-card" id="wordCard">
+          <img id="wordImage" src="" alt="">
+          <figcaption><span class="word" id="word" lang="pab"></span><span class="gloss so-professor" id="gloss"></span><span class="dots" id="dots" aria-hidden="true"></span></figcaption>
+        </figure>
+      </div>
+
+      <div class="scene outro" id="outro">
+        <div class="all-letters" id="allLetters"></div>
+      </div>
+
+      <ol class="track" id="track" aria-hidden="true"></ol>
+      <div class="band bottom" aria-hidden="true"></div>
+      <button class="big-play" id="bigPlay" type="button" aria-label="Tocar">▶ Tocar</button>
+    </div>
+
+    <div class="controls" role="group" aria-label="Controles do vídeo">
+      <button id="play" type="button" aria-label="Tocar" title="Tocar / pausar">▶ Tocar</button>
+      <button id="prev" type="button" aria-label="Letra anterior" title="Letra anterior">⏮</button>
+      <button id="next" type="button" aria-label="Próxima letra" title="Próxima letra">⏭</button>
+      <input id="seek" type="range" min="0" max="1000" value="0" step="1" aria-label="Posição no vídeo">
+      <span class="time" id="time">0:00</span>
+      <button id="loop" type="button" aria-pressed="false" title="Repetir sem parar" aria-label="Repetir">↻ Repetir</button>
+      <select id="speed" aria-label="Velocidade" title="Velocidade">
+        <option value="1">1×</option>
+        <option value="0.8">0,8×</option>
+        <option value="0.65">0,65×</option>
+      </select>
+      <button id="glossToggle" class="so-professor" type="button" hidden aria-pressed="false" title="Mostrar a palavra em português" aria-label="Mostrar português">PT</button>
+      <button id="full" type="button" aria-label="Tela cheia" title="Tela cheia">⛶</button>
+    </div>
+  </section>
+
+  <section class="teacher so-professor">
+    <p id="baixar" hidden><a class="download" id="baixar-link" download>Baixar o vídeo (MP4)</a> — versão com a melodia instrumental, para usar sem internet ou compartilhar.</p>
+    <p class="note" id="status"></p>
+    <p class="note">Letras da escrita da gramática de Brandão (2014), a mesma da enciclopédia desta plataforma: a b e h i k l m n o r s t w x y z
+    (a letra <b>f</b> fica de fora do vídeo por enquanto: aparece em poucas palavras, como <i lang="pab">ferakoa</i>, dia). A escrita e a ordem das letras
+    ainda não estão definidas: há mais de uma escrita em uso nas escolas (veja CULTURA.md), e os professores podem trocar tudo em data/atividades-palavras.tsv.
+    Onde nenhuma palavra da lista começa com a letra, a palavra mostra a letra no meio (<i lang="pab">koili</i>, <i lang="pab">tikore</i>, <i lang="pab">katxolo</i>).
+    Fotos livres (créditos na lista de palavras), aquarelas da Plataforma Boe Eno Moto e desenhos das Atividades.
+    A melodia é instrumental e original. Grafias sujeitas à revisão com professoras e professores Haliti-Paresi.</p>
+  </section>
+</main>
+<script>
+  // mostra o link do MP4 só se o arquivo existir na pasta (o endereço entra aqui, e não no
+  // HTML, para a verificação de links não acusar um arquivo que ainda não foi gravado)
+  const video = 'alfabeto-haliti-paresi.mp4';
+  fetch(video, { method: 'HEAD' }).then(r => {
+    if (!r.ok) return;
+    document.getElementById('baixar-link').href = video;
+    document.getElementById('baixar').hidden = false;
+  }).catch(() => {});
+</script>
+</body>
+</html>
