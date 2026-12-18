@@ -1325,31 +1325,19 @@ window.CADERNO_FORMAS = [
   "forma": "círculo",
   "exemplos": [
    {
-    "palavra": "kamae",
-    "pt": "sol",
-    "contorno": "caderno/contornos/kamae.png"
+    "palavra": "abali",
+    "pt": "peneira",
+    "contorno": ""
    }
   ]
- },
- {
-  "forma": "quadrado",
-  "exemplos": []
- },
- {
-  "forma": "triângulo",
-  "exemplos": []
- },
- {
-  "forma": "retângulo",
-  "exemplos": []
  },
  {
   "forma": "oval",
   "exemplos": [
    {
-    "palavra": "etseti",
-    "pt": "ovo",
-    "contorno": "caderno/contornos/etseti.png"
+    "palavra": "walatse",
+    "pt": "cabaça",
+    "contorno": ""
    }
   ]
  }

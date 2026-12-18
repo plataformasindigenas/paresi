@@ -17,11 +17,11 @@ Sete atividades para começar a escrever: cobrir, pintar, contar, desenhar e esc
 e embaixo há uma linha livre para a criança fazer sozinha.
 
 - **Linhas para cobrir**: oito caminhos, antes das letras, levando cada bicho até o que ele procura.
-- **Pinte e escreva**: 31 desenhos para pintar na tela ou no papel; a primeira letra do nome já vem escrita.
+- **Pinte e escreva**: livro de pintar em página dupla, com a imagem de referência, o nome em Haliti-Paresi e 12 desenhos em traço fino para pintar na tela ou no papel; a primeira letra do nome já vem escrita.
 - **Desenhe e escreva**: para cada letra, a criança desenha uma coisa cujo nome em Haliti-Paresi tem a letra e escreve o nome.
 - **Alfabeto para cobrir e pintar**: a letra grande e a pequena, uma palavra e um desenho para pintar em cada letra.
 - **Números para cobrir e contar**: de 1 a 5, com *hatita*, *hinama*, *hanama*, *zalakakoa* e *hakahe*, do dicionário da plataforma.
-- **Formas para cobrir e desenhar**: círculo, quadrado, triângulo, retângulo e oval, com exemplos como *kamae* (sol) e *etseti* (ovo).
+- **Formas para cobrir e desenhar**: só o círculo e o oval, as formas que têm objeto Haliti-Paresi na lista, com a foto de *abali* (peneira) e *walatse* (cabaça).
 - **Natyo · Eu sou assim**: ficha para escrever o nome, a escola, a professora ou o professor, a mãe (*ama*) e o pai (*aba*), e desenhar a si mesmo.
 
 [**Abrir a pasta Crianças de 5 e 6 anos** →](../atividades/5-6-anos/index.html)
