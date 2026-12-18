@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="#fff" stroke="#1B1D24" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+<path d="M90 130 L310 130 L282 350 L118 350 Z"/>
+<ellipse cx="200" cy="130" rx="110" ry="26"/>
+<ellipse cx="200" cy="130" rx="92" ry="16" fill="none" stroke-width="3"/>
+<path d="M119.5 150 L138.5 348" fill="none" stroke-width="2.5"/>
+<path d="M141.0 150 L155.0 348" fill="none" stroke-width="2.5"/>
+<path d="M162.5 150 L171.5 348" fill="none" stroke-width="2.5"/>
+<path d="M184.0 150 L188.0 348" fill="none" stroke-width="2.5"/>
+<path d="M205.5 150 L204.5 348" fill="none" stroke-width="2.5"/>
+<path d="M227.0 150 L221.0 348" fill="none" stroke-width="2.5"/>
+<path d="M248.5 150 L237.5 348" fill="none" stroke-width="2.5"/>
+<path d="M270.0 150 L254.0 348" fill="none" stroke-width="2.5"/>
+<path d="M291.5 150 L270.5 348" fill="none" stroke-width="2.5"/>
+<path d="M96.0 176 C150 190 250 190 304.0 176" fill="none" stroke-width="2.5"/>
+<path d="M99.5 210 C150 224 250 224 300.5 210" fill="none" stroke-width="2.5"/>
+<path d="M103.0 244 C150 258 250 258 297.0 244" fill="none" stroke-width="2.5"/>
+<path d="M106.5 278 C150 292 250 292 293.5 278" fill="none" stroke-width="2.5"/>
+<path d="M110.0 312 C150 326 250 326 290.0 312" fill="none" stroke-width="2.5"/>
+<path d="M110 130 C110 40 290 40 290 130" fill="none" stroke-width="5"/>
+</svg>

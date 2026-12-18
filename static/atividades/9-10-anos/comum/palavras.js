@@ -280,7 +280,7 @@ window.FIGURAS = [
  {
   "p": "koloho",
   "pt": "mata",
-  "img": "../../../atividades/img/koloho.svg"
+  "img": "../../../atividades/img/koloho.jpg"
  },
  {
   "p": "hati",
@@ -325,7 +325,7 @@ window.FIGURAS = [
  {
   "p": "kani",
   "pt": "pequi",
-  "img": "../../../atividades/img/kani.svg"
+  "img": "../../../atividades/img/kani.jpg"
  },
  {
   "p": "katyola",

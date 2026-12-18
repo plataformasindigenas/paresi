@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="#fff" stroke="#1B1D24" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+  <!-- panela de barro -->
+  <ellipse cx="200" cy="352" rx="130" ry="16" fill="none" stroke-width="3"/>
+  <path d="M96 150 C60 210 70 300 130 340 C170 362 230 362 270 340 C330 300 340 210 304 150 Z"/>
+  <path d="M88 132 C88 118 312 118 312 132 C312 150 88 150 88 132 Z"/>
+  <path d="M104 140 C150 132 250 132 296 140" fill="none" stroke-width="3"/>
+  <!-- faixas para pintar -->
+  <path d="M84 200 C150 222 250 222 316 200" fill="none" stroke-width="3"/>
+  <path d="M80 236 C150 260 250 260 320 236" fill="none" stroke-width="3"/>
+  <path d="M92 290 C155 312 245 312 308 290" fill="none" stroke-width="3"/>
+  <!-- alças -->
+  <path d="M74 178 C46 176 46 214 78 214" fill="none"/>
+  <path d="M326 178 C354 176 354 214 322 214" fill="none"/>
+  <!-- fumaça -->
+  <path d="M170 104 C150 84 186 70 166 46 M206 100 C188 78 224 64 204 36 M242 104 C224 84 258 70 238 46" fill="none" stroke-width="3"/>
+</svg>

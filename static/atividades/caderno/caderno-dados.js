@@ -191,7 +191,7 @@ window.CADERNO_DESENHOS = [
   "palavra": "ahite",
   "pt": "urucum",
   "grupo": "plantas",
-  "cor": "img/ahite.svg",
+  "cor": "img/ahite.jpg",
   "contorno": "caderno/contornos/ahite.png",
   "audio": ""
  },
@@ -199,7 +199,7 @@ window.CADERNO_DESENHOS = [
   "palavra": "kani",
   "pt": "pequi",
   "grupo": "plantas",
-  "cor": "img/kani.svg",
+  "cor": "img/kani.jpg",
   "contorno": "caderno/contornos/kani.png",
   "audio": ""
  },
@@ -207,7 +207,7 @@ window.CADERNO_DESENHOS = [
   "palavra": "konaho",
   "pt": "cará",
   "grupo": "plantas",
-  "cor": "img/konaho.svg",
+  "cor": "img/konaho.jpg",
   "contorno": "caderno/contornos/konaho.png",
   "audio": ""
  },
@@ -223,7 +223,7 @@ window.CADERNO_DESENHOS = [
   "palavra": "kono",
   "pt": "algodão",
   "grupo": "plantas",
-  "cor": "img/kono.svg",
+  "cor": "img/kono.jpg",
   "contorno": "caderno/contornos/kono.png",
   "audio": ""
  },
@@ -231,7 +231,7 @@ window.CADERNO_DESENHOS = [
   "palavra": "komata",
   "pt": "feijão",
   "grupo": "plantas",
-  "cor": "img/komata.svg",
+  "cor": "img/komata.jpg",
   "contorno": "caderno/contornos/komata.png",
   "audio": ""
  },
@@ -249,6 +249,38 @@ window.CADERNO_DESENHOS = [
   "grupo": "alimentos",
   "cor": "img/etseti.svg",
   "contorno": "caderno/contornos/etseti.png",
+  "audio": ""
+ },
+ {
+  "palavra": "txini",
+  "pt": "onça",
+  "grupo": "animais",
+  "cor": "img/txini.jpg",
+  "contorno": "caderno/contornos/txini.png",
+  "audio": ""
+ },
+ {
+  "palavra": "kotyoi",
+  "pt": "anta",
+  "grupo": "animais",
+  "cor": "img/kotyoi.jpg",
+  "contorno": "caderno/contornos/kotyoi.png",
+  "audio": ""
+ },
+ {
+  "palavra": "hawaretse",
+  "pt": "queixada",
+  "grupo": "animais",
+  "cor": "img/hawaretse.jpg",
+  "contorno": "caderno/contornos/hawaretse.png",
+  "audio": ""
+ },
+ {
+  "palavra": "oli",
+  "pt": "capivara",
+  "grupo": "animais",
+  "cor": "img/oli.jpg",
+  "contorno": "caderno/contornos/oli.png",
   "audio": ""
  }
 ];
@@ -569,7 +601,7 @@ window.CADERNO_GLOSSARIO = [
     "palavra": "koloho",
     "pt": "mata",
     "audio": "",
-    "img": "img/koloho.svg"
+    "img": "img/koloho.jpg"
    },
    {
     "palavra": "makiya",
@@ -618,7 +650,7 @@ window.CADERNO_GLOSSARIO = [
     "palavra": "ahite",
     "pt": "urucum",
     "audio": "",
-    "img": "img/ahite.svg"
+    "img": "img/ahite.jpg"
    },
    {
     "palavra": "alohe",
@@ -630,13 +662,13 @@ window.CADERNO_GLOSSARIO = [
     "palavra": "kani",
     "pt": "pequi",
     "audio": "",
-    "img": "img/kani.svg"
+    "img": "img/kani.jpg"
    },
    {
     "palavra": "konaho",
     "pt": "cará",
     "audio": "",
-    "img": "img/konaho.svg"
+    "img": "img/konaho.jpg"
    },
    {
     "palavra": "zohitya",
@@ -648,13 +680,13 @@ window.CADERNO_GLOSSARIO = [
     "palavra": "kono",
     "pt": "algodão",
     "audio": "",
-    "img": "img/kono.svg"
+    "img": "img/kono.jpg"
    },
    {
     "palavra": "komata",
     "pt": "feijão",
     "audio": "",
-    "img": "img/komata.svg"
+    "img": "img/komata.jpg"
    }
   ]
  },

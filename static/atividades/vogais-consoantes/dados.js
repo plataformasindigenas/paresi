@@ -68,7 +68,8 @@ const TEMAS = {
    {
     "palavra": "koloho",
     "pt": "mata",
-    "img": "../../atividades/img/koloho.svg",
+    "img": "../../atividades/img/koloho.jpg",
+    "credito": "Foto do acervo da Plataforma Enawenê-Nawê (mata na beira do rio)",
     "audio": null
    },
    {
@@ -150,7 +151,8 @@ const TEMAS = {
    {
     "palavra": "ahite",
     "pt": "urucum",
-    "img": "../../atividades/img/ahite.svg",
+    "img": "../../atividades/img/ahite.jpg",
+    "credito": "Foto do acervo da Plataforma Enawenê-Nawê (urucum, ahete)",
     "audio": null
    },
    {
@@ -163,13 +165,15 @@ const TEMAS = {
    {
     "palavra": "kani",
     "pt": "pequi",
-    "img": "../../atividades/img/kani.svg",
+    "img": "../../atividades/img/kani.jpg",
+    "credito": "Foto do acervo da Plataforma Enawenê-Nawê (pequi, kolowali)",
     "audio": null
    },
    {
     "palavra": "konaho",
     "pt": "cará",
-    "img": "../../atividades/img/konaho.svg",
+    "img": "../../atividades/img/konaho.jpg",
+    "credito": "Foto do acervo da Plataforma Enawenê-Nawê (cará, hakali)",
     "audio": null
    },
    {
@@ -181,13 +185,15 @@ const TEMAS = {
    {
     "palavra": "kono",
     "pt": "algodão",
-    "img": "../../atividades/img/kono.svg",
+    "img": "../../atividades/img/kono.jpg",
+    "credito": "Foto do acervo da Plataforma Boe Eno Moto (algodão)",
     "audio": null
    },
    {
     "palavra": "komata",
     "pt": "feijão",
-    "img": "../../atividades/img/komata.svg",
+    "img": "../../atividades/img/komata.jpg",
+    "credito": "Ilustração botânica do acervo da Plataforma Enawenê-Nawê (feijão-de-corda, kowatairo)",
     "audio": null
    }
   ]

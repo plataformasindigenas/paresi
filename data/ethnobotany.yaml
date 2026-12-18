@@ -10,20 +10,20 @@
 - id: 2
   name_indigenous: konaho
   name_portuguese: cará
-  pic_link: images/ethnobotany_002_konaho.svg
-  pic_credit: Desenho das Atividades desta plataforma
+  pic_link: images/ethnobotany_002_konaho.jpg
+  pic_credit: Foto do acervo da Plataforma Enawenê-Nawê
 - id: 3
   name_indigenous: komata
   name_portuguese: feijão
-  pic_link: images/ethnobotany_003_komata.svg
-  pic_credit: Desenho das Atividades desta plataforma
+  pic_link: images/ethnobotany_003_komata.jpg
+  pic_credit: Ilustração botânica do acervo da Plataforma Enawenê-Nawê
 - id: 4
   name_indigenous: kani
   name_portuguese: pequi
   scientific_name: Caryocar brasiliense
   family: Caryocaraceae
-  pic_link: images/ethnobotany_004_kani.svg
-  pic_credit: Desenho das Atividades desta plataforma
+  pic_link: images/ethnobotany_004_kani.jpg
+  pic_credit: Foto do acervo da Plataforma Enawenê-Nawê
 - id: 5
   name_indigenous: katyola
   name_portuguese: mangaba
@@ -53,8 +53,8 @@
   family: Bixaceae
   usage: pintura
   descriptions_of_use: Dá o vermelho da pintura (enciclopédia, Peneiras, cestos e algodão).
-  pic_link: images/ethnobotany_008_ahite.svg
-  pic_credit: Desenho das Atividades desta plataforma
+  pic_link: images/ethnobotany_008_ahite.jpg
+  pic_credit: Foto do acervo da Plataforma Enawenê-Nawê
 - id: 9
   name_indigenous: zana
   name_portuguese: jenipapo
@@ -70,8 +70,8 @@
   usage: artesanato
   descriptions_of_use: É fiado e tecido em redes, braçadeiras, cintos e zamata, as tipoias para carregar
     bebês (enciclopédia, Peneiras, cestos e algodão).
-  pic_link: images/ethnobotany_010_kono.svg
-  pic_credit: Desenho das Atividades desta plataforma
+  pic_link: images/ethnobotany_010_kono.jpg
+  pic_credit: Foto do acervo da Plataforma Boe Eno Moto
 - id: 11
   name_indigenous: walatse
   name_portuguese: cabaça

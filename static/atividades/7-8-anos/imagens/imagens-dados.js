@@ -87,7 +87,8 @@ window.DESENHOS = [
  {
   "palavra": "kani",
   "pt": "pequi",
-  "img": "../../atividades/img/kani.svg"
+  "img": "../../atividades/img/kani.jpg",
+  "credito": "Foto do acervo da Plataforma Enawenê-Nawê (pequi, kolowali)"
  },
  {
   "palavra": "txini",

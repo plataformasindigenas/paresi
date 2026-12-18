@@ -32,7 +32,7 @@ irikati	fogo	natureza	42	fire	irikati.svg	Desenho das Atividades (scripts/ativid
 atya	árvore	natureza	124	tree	atya.svg	Desenho das Atividades (scripts/atividades/desenhar.py)
 iyeti	flor	natureza	55	flower (/ijeti/)	iyeti.svg	Desenho das Atividades (scripts/atividades/desenhar.py)
 tyairi	serra	natureza	99	mountain	tyairi.svg	Desenho das Atividades (scripts/atividades/desenhar.py)
-koloho	mata	natureza	252	forest	koloho.svg	Desenho das Atividades (scripts/atividades/desenhar.py)
+koloho	mata	natureza	252	forest	koloho.jpg	Foto do acervo da Plataforma Enawenê-Nawê (mata na beira do rio)
 makiya	noite	natureza	138	night		
 ferakoa	dia	natureza	36	day		
 waikohe	terra	natureza	171	land		
@@ -47,13 +47,13 @@ walatse	cabaça	objetos	34	gourd	walatse.jpg	Melinda Hoehn, CC BY-NC-SA, via iNa
 kozeto	milho	plantas	162	corn	kozeto.jpg	Aquarela das Atividades da Plataforma Boe Eno Moto (desenho genérico, sem nada próprio de um povo)
 katyola	mangaba	plantas	182	mangaba	katyola.jpg	João Medeiros, CC BY, via iNaturalist (foto Mangaba usada na Plataforma Boe Eno Moto)
 zana	jenipapo	plantas	193	genipap	zana.svg	Desenho das Atividades (scripts/atividades/desenhar.py)
-ahite	urucum	plantas	171	annatto	ahite.svg	Desenho das Atividades (scripts/atividades/desenhar.py)
+ahite	urucum	plantas	171	annatto	ahite.jpg	Foto do acervo da Plataforma Enawenê-Nawê (urucum, ahete)
 alohe	araticum	plantas	170	araticuna	alohe.jpg	Domínio público (CC0), via iNaturalist (foto Marolo / araticum / cabeça-de-nego usada na Plataforma Boe Eno Moto)
-kani	pequi	plantas	122	pequi	kani.svg	Desenho das Atividades (scripts/atividades/desenhar.py)
-konaho	cará	plantas	196	yam	konaho.svg	Desenho das Atividades (scripts/atividades/desenhar.py)
+kani	pequi	plantas	122	pequi	kani.jpg	Foto do acervo da Plataforma Enawenê-Nawê (pequi, kolowali)
+konaho	cará	plantas	196	yam	konaho.jpg	Foto do acervo da Plataforma Enawenê-Nawê (cará, hakali)
 zohitya	caju	plantas	178	cashew	zohitya.svg	Desenho das Atividades (scripts/atividades/desenhar.py)
-kono	algodão	plantas	170	cotton	kono.svg	Desenho das Atividades (scripts/atividades/desenhar.py)
-komata	feijão	plantas	150	bean	komata.svg	Desenho das Atividades (scripts/atividades/desenhar.py)
+kono	algodão	plantas	170	cotton	kono.jpg	Foto do acervo da Plataforma Boe Eno Moto (algodão)
+komata	feijão	plantas	150	bean	komata.jpg	Ilustração botânica do acervo da Plataforma Enawenê-Nawê (feijão-de-corda, kowatairo)
 maha	mel	alimentos	83	honey	maha.svg	Desenho das Atividades (scripts/atividades/desenhar.py)
 etseti	ovo	alimentos	171	egg	etseti.svg	Desenho das Atividades (scripts/atividades/desenhar.py)
 tolohe	farinha	alimentos	171	manioc flour		

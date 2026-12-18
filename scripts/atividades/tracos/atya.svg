@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="#fff" stroke="#1B1D24" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+  <!-- árvore -->
+  <path d="M40 372 C120 356 280 356 360 372" fill="none" stroke-width="3"/>
+  <path d="M182 368 C186 320 184 270 176 230 L150 204 L160 198 L184 218 C186 196 188 180 192 168 L208 168 C210 186 212 200 214 214 L244 190 L252 198 L222 230 C216 270 214 320 220 368 Z"/>
+  <path d="M196 260 C198 290 198 320 196 350 M206 236 C210 250 212 262 210 276" fill="none" stroke-width="3"/>
+  <!-- copa em nuvens fechadas -->
+  <path d="M110 186 C70 180 58 128 96 110 C88 70 136 46 166 70 C178 32 240 30 252 70 C284 50 330 76 316 116 C352 130 344 186 300 188 C290 214 250 220 232 204 C214 222 176 220 166 202 C146 216 112 210 110 186 Z"/>
+  <path d="M130 150 C150 140 168 146 176 160 M220 112 C240 104 262 110 268 126 M190 92 C200 84 214 84 222 92 M250 160 C268 152 286 158 292 170" fill="none" stroke-width="3"/>
+  <!-- frutas -->
+  <circle cx="150" cy="118" r="11"/><circle cx="276" cy="140" r="11"/><circle cx="214" cy="150" r="11"/><circle cx="118" cy="168" r="10"/>
+</svg>
