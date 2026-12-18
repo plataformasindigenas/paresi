@@ -1,15 +1,15 @@
 #!/usr/bin/env python3
 """Instruções das Atividades: lista o que está em português e monta static/atividades/comum/instrucoes.js.
 
-As crianças Haliti-Paresi aprendem primeiro a língua do povo, e muitas ainda não falam português. Toda instrução das atividades tem uma
+As atividades são bilíngues (as crianças Haliti-Paresi falam Haliti-Paresi e português). Toda instrução das atividades tem uma
 chave (data-i18n="chave" no HTML, ou Professor.t("chave", "português") / ["chave", "português"] no JavaScript).
 
 1. Este script procura todas as chaves nas páginas de static/atividades/ e atualiza data/atividades-instrucoes.tsv
    (colunas: chave, pagina, portugues, haliti_paresi). Chaves novas entram com haliti_paresi vazio; as traduções
    que já estão no arquivo ficam como estão.
 2. As professoras e os professores Haliti-Paresi escrevem a tradução na coluna haliti_paresi (nunca a inventamos).
-3. Rodando de novo, o script gera comum/instrucoes.js: com a tradução, a criança vê a instrução em Haliti-Paresi
-   e o português fica só no modo professor.
+3. Rodando de novo, o script gera comum/instrucoes.js: com a tradução, a instrução aparece em Haliti-Paresi
+   e, ao lado, em português.
 
 Uso: python3 scripts/atividades/instrucoes.py
 """

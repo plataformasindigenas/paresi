@@ -5,17 +5,17 @@ nav: 2
 ---
 Games and exercises to learn, practise and share the **Haliti-Paresi language**, organized in folders by age, following the model of the Boe Eno Moto platform's Activities. They work on computers and phones, and most can be printed on A4.
 
-Haliti-Paresi children learn their own language first, and many do not yet speak Portuguese, so the activities show **no Portuguese to children**: clues are pictures, colours and numbers, and buttons use symbols. A **👩‍🏫 Professor** (teacher) button shows the Portuguese for teachers; instructions are marked 👩‍🏫 for teachers to explain in the language until Haliti-Paresi teachers write a translation later.
+Haliti-Paresi children speak both languages, Haliti-Paresi and Portuguese, so the activities are **bilingual**: words appear in Haliti-Paresi with the Portuguese alongside. Instructions are in Portuguese; Haliti-Paresi teachers can write a translation later, and the instruction will then appear in both languages.
 
 ## Children aged 5 and 6
 
-Four activities to start writing: an "I am like this" sheet (*natyo*), lines to trace, an alphabet to trace and colour, and 31 drawings to colour and name.
+Seven activities to start writing: lines to trace, 31 drawings to colour and name, draw-and-write for each letter, an alphabet to trace and colour, numbers 1 to 5 to trace and count, shapes to trace and draw, and an "I am like this" sheet (*natyo*). Tracing models use a solid line, with a blank line below for the child to try alone.
 
 [**Open the folder Children aged 5 and 6** →](../atividades/5-6-anos/index.html)
 
 ## Children aged 7 to 8
 
-Twelve activities with a provisional set of letters (a b e f h i k l m n o r s t w x y z): an alphabet video with music, vowels and consonants, match picture and word, read, copy and draw, parts of the body, a memory game, plants, colours, a crossword, a word search, an exercise book with nine exercises, and a picture word book.
+Thirteen activities with a provisional set of letters (a b e f h i k l m n o r s t w x y z): an alphabet video with music, vowels and consonants, match picture and word, read, copy and draw, parts of the body, a memory game, plants, colours, a crossword, a word search, an exercise book with thirteen exercises, opposite words, and a picture word book.
 
 [**Open the folder Children aged 7 to 8** →](../atividades/7-8-anos/index.html)
 

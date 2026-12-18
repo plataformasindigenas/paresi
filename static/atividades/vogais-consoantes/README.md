@@ -12,7 +12,7 @@ a escrita da gramática de Brandão 2014, a mesma da enciclopédia desta platafo
 | `so-consoantes.html` | Vê a imagem e escolhe a palavra escrita **só com as consoantes**. Ex.: `k_m__` = kamae. |
 
 - Dois temas: **Objetos e natureza** e **Animais**. O tema pode ir no endereço: `so-vogais.html?tema=animais`.
-- Rodadas de 8 perguntas; depois do acerto aparece a palavra inteira (o português só no modo 👩‍🏫 Professor).
+- Rodadas de 8 perguntas; depois do acerto aparece a palavra inteira (com o português ao lado).
 - **Imprimir ficha**: folha A4 (nome, escola, data; 8 itens) e a folha do gabarito, sempre iguais para o mesmo tema.
 
 ## Arquivos

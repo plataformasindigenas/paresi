@@ -1,19 +1,7 @@
 chave	pagina	portugues	haliti_paresi
-menu56.card1	5-6-anos/	Natyo · Eu sou assim	
-menu56.card2	5-6-anos/	Linhas para cobrir	
-alfabeto56.folha	5-6-anos/alfabeto/	Pinte a letra grande, cubra as letras pontilhadas, pinte o desenho e copie a palavra na linha.	
-alfabeto56.instrucao	5-6-anos/alfabeto/	Escolha uma letra. Cubra a letra com o dedo, veja a palavra e procure a letra dentro dela.	
-menu56.card3	5-6-anos/alfabeto/	Alfabeto para cobrir e pintar	
-menu56.voltar	5-6-anos/alfabeto/	Crianças de 5 e 6 anos	
-colorir.folha	5-6-anos/colorir/	Pinte o desenho e complete o nome em Haliti-Paresi. A primeira letra já está escrita.	
-colorir.instrucao	5-6-anos/colorir/	Escolha um desenho, escolha uma cor e toque no desenho para pintar. Depois complete o nome em Haliti-Paresi.	
-menu56.card4	5-6-anos/colorir/	Pinte e escreva	
-eusou.folha	5-6-anos/eu-sou/	Escreva e desenhe você mesmo.	
-eusou.instrucao	5-6-anos/eu-sou/	Escreva quem você é e desenhe você mesmo. O que você escreve fica só neste aparelho.	
-linhas.folha	5-6-anos/linhas/	Cubra o pontilhado com o lápis. Na linha de baixo, continue sozinho a partir do começo.	
-linhas.instrucao	5-6-anos/linhas/	Cubra o pontilhado com o dedo, do começo (●) até o fim. No papel, cubra com o lápis e depois continue sozinho na linha de baixo.	
 menu78.card1	7-8-anos/	Alfabeto Haliti-Paresi	
 menu78.card10	7-8-anos/	Caça-palavras	
+menu78.card11	7-8-anos/	Caderno de exercícios	
 menu78.card12	7-8-anos/	Caderno de palavras	
 menu78.card2	7-8-anos/	Vogais e consoantes	
 menu78.card3	7-8-anos/	Ligue imagem e palavra	
@@ -26,49 +14,6 @@ menu78.card9	7-8-anos/	Palavras cruzadas
 alfabeto.titulo	7-8-anos/alfabeto/	Alfabeto Haliti-Paresi	
 caca.instrucao	7-8-anos/caca-palavras/	Encontre as palavras na grade. Toque na primeira e na última letra da palavra.	
 caca.titulo	7-8-anos/caca-palavras/	Caça-palavras em Haliti-Paresi	
-caderno.circule.aba	7-8-anos/caderno/	Ache o desenho	
-caderno.circule.folha	7-8-anos/caderno/	Leia a palavra em Haliti-Paresi e faça um círculo no desenho certo.	
-caderno.circule.instr	7-8-anos/caderno/	Leia a palavra em Haliti-Paresi e toque no desenho certo.	
-caderno.circule.titulo	7-8-anos/caderno/	Leia e ache o desenho	
-caderno.complete.aba	7-8-anos/caderno/	Complete as letras	
-caderno.complete.folha	7-8-anos/caderno/	Pinte o desenho e complete o nome com as vogais que faltam: a e i o.	
-caderno.complete.instr	7-8-anos/caderno/	Escreva as vogais que faltam (a e i o).	
-caderno.complete.titulo	7-8-anos/caderno/	Complete com as vogais	
-caderno.conte.aba	7-8-anos/caderno/	Conte as letras	
-caderno.conte.consoantes	7-8-anos/caderno/	Consoantes	
-caderno.conte.folha	7-8-anos/caderno/	Para cada palavra, escreva a primeira letra, a última letra e conte as vogais, as consoantes e todas as letras.	
-caderno.conte.instr	7-8-anos/caderno/	Para cada palavra, escreva a primeira letra, a última letra e conte as vogais, as consoantes e todas as letras.	
-caderno.conte.primeira	7-8-anos/caderno/	Primeira letra	
-caderno.conte.titulo	7-8-anos/caderno/	Conte as letras	
-caderno.conte.todas	7-8-anos/caderno/	Todas as letras	
-caderno.conte.ultima	7-8-anos/caderno/	Última letra	
-caderno.conte.vogais	7-8-anos/caderno/	Vogais	
-caderno.desenhe.aba	7-8-anos/caderno/	Para desenhar	
-caderno.desenhe.folha	7-8-anos/caderno/	Leia a palavra em Haliti-Paresi e desenhe no quadro.	
-caderno.desenhe.instr	7-8-anos/caderno/	Leia a palavra em Haliti-Paresi e desenhe no quadro.	
-caderno.desenhe.titulo	7-8-anos/caderno/	Para desenhar	
-caderno.ditado.aba	7-8-anos/caderno/	Ditado	
-caderno.ditado.folha	7-8-anos/caderno/	Escute a palavra e escreva na linha.	
-caderno.ditado.instr	7-8-anos/caderno/	A professora ou o professor fala a palavra em Haliti-Paresi e a criança escreve. As palavras aparecem no modo Professor.	
-caderno.ditado.titulo	7-8-anos/caderno/	Ditado	
-caderno.enumere.aba	7-8-anos/caderno/	Enumere	
-caderno.enumere.folha	7-8-anos/caderno/	Escreva no quadrinho de cada desenho o número da palavra em Haliti-Paresi.	
-caderno.enumere.instr	7-8-anos/caderno/	Escreva no quadrinho de cada desenho o número da palavra em Haliti-Paresi.	
-caderno.enumere.titulo	7-8-anos/caderno/	Enumere	
-caderno.escreva.aba	7-8-anos/caderno/	Escreva o nome	
-caderno.escreva.folha	7-8-anos/caderno/	Pinte o desenho e escreva o nome em Haliti-Paresi. Use as palavras do quadro.	
-caderno.escreva.instr	7-8-anos/caderno/	Olhe o desenho e escreva o nome em Haliti-Paresi. As palavras estão no quadro.	
-caderno.escreva.titulo	7-8-anos/caderno/	Escreva o nome em Haliti-Paresi	
-caderno.ligue.aba	7-8-anos/caderno/	Ligue	
-caderno.ligue.folha	7-8-anos/caderno/	Ligue cada palavra em Haliti-Paresi ao desenho certo.	
-caderno.ligue.instr	7-8-anos/caderno/	Toque numa palavra em Haliti-Paresi e depois no desenho certo.	
-caderno.ligue.titulo	7-8-anos/caderno/	Ligue a palavra ao desenho	
-caderno.marque.aba	7-8-anos/caderno/	Marque a correta	
-caderno.marque.folha	7-8-anos/caderno/	Pinte o desenho e marque o nome certo em Haliti-Paresi.	
-caderno.marque.instr	7-8-anos/caderno/	Olhe o desenho e toque no nome certo em Haliti-Paresi.	
-caderno.marque.titulo	7-8-anos/caderno/	Marque a palavra certa	
-menu78.card11	7-8-anos/caderno/	Caderno de exercícios	
-menu78.voltar	7-8-anos/caderno/	Crianças de 7 a 8 anos	
 cores.instrucao	7-8-anos/cores/	Observe a cor e escolha a palavra correspondente em Haliti-Paresi.	
 cores.pergunta	7-8-anos/cores/	Qual é o nome desta cor em Haliti-Paresi?	
 cores.titulo	7-8-anos/cores/	Cores em Haliti-Paresi	

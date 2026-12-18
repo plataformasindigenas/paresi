@@ -28,6 +28,14 @@ with open(os.path.join(RAIZ, "data", "atividades-palavras.tsv"), encoding="utf-8
         PAL[N(r["palavra"]).lower()] = r
 
 
+# Só palavras do acervo da plataforma: toda palavra da lista precisa estar no dicionário (data/dictionary.tsv).
+with open(os.path.join(RAIZ, "data", "dictionary.tsv"), encoding="utf-8") as f:
+    DIC = {N(r["entry"]).lower() for r in csv.DictReader(f, delimiter="\t")}
+_fora = [p for p in PAL if p not in DIC]
+if _fora:
+    raise SystemExit(f"palavras fora do dicionário da plataforma: {_fora}")
+
+
 def pal(p):
     if p not in PAL:
         raise SystemExit(f"não está em data/atividades-palavras.tsv: {p}")
@@ -54,13 +62,48 @@ ALFABETO = [
     ("t", "tikore"), ("w", "kawalo"), ("x", "katxolo"), ("y", "iyakare"), ("z", "zoretse"),
 ]
 
+# ---------------------------------------------------------------- números de 1 a 10 (5 e 6 anos)
+# Só os números que estão no dicionário da plataforma (data/dictionary.tsv): 1 a 5, de Brandão (2014),
+# pp. 104 e 106. (número, palavra, nome em português, desenho para contar: um objeto só por desenho)
+NUMEROS = [(1, "hatita", "um", "awo"), (2, "hinama", "dois", "boloko"), (3, "hanama", "três", "kawalo"),
+           (4, "zalakakoa", "quatro", "onore"), (5, "hakahe", "cinco", "etseti")]
+
+# ---------------------------------------------------------------- formas (5 e 6 anos)
+# A gramática não tem nomes para as formas: ficam em português. Exemplos: coisas com nome na lista
+# (palavra, desenho em contorno ou "").
+FORMAS = [
+    ("círculo", [("kamae", "kamae")]),
+    ("quadrado", []),
+    ("triângulo", []),
+    ("retângulo", []),
+    ("oval", [("etseti", "etseti")]),
+]
+
 # ---------------------------------------------------------------- glossário (categorias da lista)
 GRUPOS = [
     ("animais", "Animais"), ("natureza", "Natureza"), ("plantas", "Plantas"), ("alimentos", "Alimentos"),
     ("objetos", "Casa e objetos"), ("lugares", "Lugares"), ("pessoas", "Pessoas e família"),
     ("corpo", "Corpo"), ("numeros", "Números"), ("cores", "Cores"), ("acoes", "Fazer"),
-    ("quando", "Quando"), ("dizer", "Como é"),
+    ("quando", "Quando"), ("dizer", "Como é"), ("outras", "Outras palavras"),
 ]
+
+# ---------------------------------------------------------------- palavras opostas (7 a 8 anos)
+# (palavra, emoji) × (palavra, emoji); o português vem da lista de palavras
+OPOSTOS = [
+    (("kalore", "🐘"), ("kirane", "🐜")), (("ferakoa", "☀️"), ("makiya", "🌙")), (("iyoma", "⚪"), ("kiya", "⚫")),
+    (("kafaka", "⬅️"), ("makani", "➡️")), (("ena", "👨"), ("ohiro", "👩")),
+    (("zoimahaliti", "👦"), ("zoimahaloti", "👧")), (("aba", "👨‍👧"), ("ama", "👩‍👧")), (("atyotyo", "👴"), ("abe", "👵")),
+]
+# fotos para grande × pequeno e branco × preto (palavras com foto na lista)
+FAUNA_GRANDE_PEQUENO = [("kotyoi", "koili"), ("txini", "katxolo"), ("tikore", "mahiye"), ("hawaretse", "kohatse")]
+FAUNA_BRANCO_PRETO = [("onore", "mahiye")]
+
+# ---------------------------------------------------------------- sinônimos (9 e 10 anos)
+# pares com o mesmo sentido na gramática; as diferenças de uso são para a criança investigar
+# O dicionário da plataforma ainda não tem sinônimos: a atividade Sinônimos fica de fora por enquanto.
+SINONIMOS = []
+# bicho com dois nomes: (palavra com foto, nome 1, nome 2, o que diz a gramática)
+DOIS_NOMES = []
 NOTAS = {
     "cores": "Na língua as cores são verbos; aqui vai a raiz (Brandão 2014).",
     "corpo": "Partes do corpo têm dono; aqui vai a forma sem dono (-ti), como na gramática.",
@@ -123,7 +166,7 @@ def main():
         if not r["imagem"]:
             raise SystemExit(f"{p} não tem imagem na lista")
         desenhos.append({"palavra": p, "pt": r["portugues"], "grupo": r["categoria"], "cor": "img/" + r["imagem"],
-                         "contorno": f"caderno/contornos/{p}.png"})
+                         "contorno": f"caderno/contornos/{p}.png", "audio": ""})
     por_palavra = {x["palavra"]: x for x in desenhos}
 
     alfabeto = []
@@ -131,11 +174,11 @@ def main():
         x = por_palavra[p]
         if letra not in p:
             raise SystemExit(f"a letra {letra} não está em {p}")
-        alfabeto.append({"letra": letra, "palavra": p, "pt": x["pt"], "contorno": x["contorno"], "cor": x["cor"]})
+        alfabeto.append({"letra": letra, "palavra": p, "pt": x["pt"], "contorno": x["contorno"], "cor": x["cor"], "audio": ""})
 
     glossario = []
     for cat, nome in GRUPOS:
-        ps = [{"palavra": k, "pt": r["portugues"], **({"img": "img/" + r["imagem"]} if r["imagem"] else {})}
+        ps = [{"palavra": k, "pt": r["portugues"], "audio": "", **({"img": "img/" + r["imagem"]} if r["imagem"] else {})}
               for k, r in PAL.items() if r["categoria"] == cat]
         g = {"grupo": nome, "palavras": ps}
         if cat in NOTAS:
@@ -145,13 +188,42 @@ def main():
     if soltas:
         raise SystemExit(f"categoria sem grupo no glossário: {soltas}")
 
+    numeros = []
+    for n, p, pt, desenho in NUMEROS:
+        if p and pal(p)["portugues"] != pt:
+            raise SystemExit(f"número {n}: {p} não é {pt} na lista")
+        x = por_palavra[desenho]
+        numeros.append({"n": n, "palavra": p or pt, "pt": pt, "emPortugues": not p, "desenho": x["palavra"],
+                        "desenhoPt": x["pt"].split(",")[0], "contorno": x["contorno"]})
+    formas = [{"forma": nome, "exemplos": [{"palavra": p, "pt": pal(p)["portugues"], "contorno": por_palavra[d]["contorno"] if d else ""}
+                                           for p, d in ex]} for nome, ex in FORMAS]
+
+    opostos = [[{"palavra": w, "pt": pal(w)["portugues"], "emoji": e, "audio": ""} for w, e in par] for par in OPOSTOS]
+
+    def foto(w):
+        r = pal(w)
+        if not r["imagem"] or not r["credito_imagem"]:
+            raise SystemExit(f"{w} precisa de foto com crédito")
+        return {"palavra": w, "pt": r["portugues"], "img": "img/" + r["imagem"], "credito": r["credito_imagem"], "audio": ""}
+    fauna_opostos = {"grande_pequeno": [[foto(a), foto(b)] for a, b in FAUNA_GRANDE_PEQUENO],
+                     "branco_preto": [[foto(a), foto(b)] for a, b in FAUNA_BRANCO_PRETO]}
+    sinonimos = [{"sentido": sentido, "palavras": [{"palavra": w, "pt": f'{pal(w)["portugues"]} (p. {pal(w)["pagina"]})', "audio": ""}
+                                                   for w in (a, b)]} for sentido, a, b in SINONIMOS]
+    fauna_dois = []
+    for w, a, b, nota in DOIS_NOMES:
+        pal(a), pal(b)
+        fauna_dois.append({**foto(w), "palavra": a, "nomes": [a, b], "dicionario": nota})
+
     with open(os.path.join(SAIDA, "caderno-dados.js"), "w", encoding="utf-8") as f:
         f.write("// Caderno de atividades Haliti-Paresi: palavras com desenho, alfabeto para cobrir e glossário.\n")
         f.write("// Palavras de data/atividades-palavras.tsv (Brandão 2014), a conferir com professoras e professores Haliti-Paresi.\n")
         f.write("// Caminhos a partir de static/atividades/. Gerado por scripts/atividades/gerar_caderno.py:\n")
-        f.write("// edite o script, não este arquivo. O português (pt) aparece só no modo Professor.\n")
+        f.write("// edite o script, não este arquivo. Atividades bilíngues: palavra em Haliti-Paresi e sentido em português.\n")
         for nome, val in (("CADERNO_DESENHOS", desenhos), ("CADERNO_ALFABETO", alfabeto),
-                          ("CADERNO_GLOSSARIO", glossario)):
+                          ("CADERNO_GLOSSARIO", glossario), ("CADERNO_OPOSTOS", opostos),
+                          ("CADERNO_SINONIMOS", sinonimos), ("CADERNO_FAUNA_OPOSTOS", fauna_opostos),
+                          ("CADERNO_FAUNA_DOIS_NOMES", fauna_dois), ("CADERNO_NUMEROS", numeros),
+                          ("CADERNO_FORMAS", formas)):
             f.write(f"window.{nome} = {json.dumps(val, ensure_ascii=False, indent=1)};\n")
 
     if "--sem-contornos" not in sys.argv:
@@ -170,7 +242,8 @@ def main():
                 contorno(src, os.path.join(ATIV, x["contorno"]), desenho=desenho)
 
     print(f"{len(desenhos)} desenhos, {len(alfabeto)} letras, "
-          f"{sum(len(g['palavras']) for g in glossario)} palavras no glossário")
+          f"{sum(len(g['palavras']) for g in glossario)} palavras no glossário, {len(opostos)} pares de opostos, "
+          f"{len(sinonimos)} pares de sinônimos, {len(numeros)} números, {len(formas)} formas")
 
 
 if __name__ == "__main__":

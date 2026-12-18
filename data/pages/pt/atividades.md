@@ -6,26 +6,29 @@ nav: 2
 Jogos e propostas para aprender, praticar e compartilhar a **língua Haliti-Paresi**, organizados em pastas por idade, no mesmo
 modelo das Atividades da Plataforma Boe Eno Moto. Funcionam no computador e no celular, e quase todas têm folha A4 para imprimir.
 
-As crianças Haliti-Paresi aprendem primeiro a língua do povo, e muitas ainda não falam português. Por isso as atividades
-**não mostram português para as crianças**: as pistas são figuras, cores e números, e os botões usam símbolos (→ ✓ ↻ 🖨 🧽 ★).
-O botão **👩‍🏫 Professor**, no canto de cada página, mostra o português para a professora ou o professor. As instruções em
-português aparecem marcadas com 👩‍🏫, para serem lidas e explicadas na língua, até que as professoras e os professores Haliti-Paresi
-escrevam a tradução mais tarde; com a tradução, a criança passa a ler a instrução em Haliti-Paresi.
+As crianças Haliti-Paresi falam as duas línguas, Haliti-Paresi e português, por isso as atividades são **bilíngues**:
+as palavras aparecem em Haliti-Paresi e o português fica à vista, ao lado.
+As instruções estão em português; as professoras e os professores Haliti-Paresi podem escrever a tradução mais tarde, e então
+a instrução passa a aparecer nas duas línguas.
 
 ## Crianças de 5 e 6 anos
 
-Quatro atividades para começar a escrever: cobrir, pintar e escrever.
+Sete atividades para começar a escrever: cobrir, pintar, contar, desenhar e escrever. Os modelos para cobrir têm traço contínuo,
+e embaixo há uma linha livre para a criança fazer sozinha.
 
-- **Natyo · Eu sou assim**: ficha para escrever o nome, a escola, a professora ou o professor, a mãe (*ama*) e o pai (*aba*), e desenhar a si mesmo.
-- **Linhas para cobrir**: oito tipos de linha, antes das letras.
+- **Linhas para cobrir**: oito caminhos, antes das letras, levando cada bicho até o que ele procura.
+- **Pinte e escreva**: 31 desenhos para pintar na tela ou no papel; a primeira letra do nome já vem escrita.
+- **Desenhe e escreva**: para cada letra, a criança desenha uma coisa cujo nome em Haliti-Paresi tem a letra e escreve o nome.
 - **Alfabeto para cobrir e pintar**: a letra grande e a pequena, uma palavra e um desenho para pintar em cada letra.
-- **Pinte e escreva**: 31 desenhos para pintar tocando na tela; a primeira letra do nome já vem escrita.
+- **Números para cobrir e contar**: de 1 a 5, com *hatita*, *hinama*, *hanama*, *zalakakoa* e *hakahe*, do dicionário da plataforma.
+- **Formas para cobrir e desenhar**: círculo, quadrado, triângulo, retângulo e oval, com exemplos como *kamae* (sol) e *etseti* (ovo).
+- **Natyo · Eu sou assim**: ficha para escrever o nome, a escola, a professora ou o professor, a mãe (*ama*) e o pai (*aba*), e desenhar a si mesmo.
 
 [**Abrir a pasta Crianças de 5 e 6 anos** →](../atividades/5-6-anos/index.html)
 
 ## Crianças de 7 a 8 anos
 
-Doze atividades com as letras usadas nas atividades (a b e f h i k l m n o r s t w x y z, escrita provisória):
+Treze atividades com as letras usadas nas atividades (a b e f h i k l m n o r s t w x y z, escrita provisória):
 
 - **Alfabeto**: vídeo com música e uma palavra ilustrada para cada letra.
 - **Vogais e consoantes**: a palavra aparece só com as vogais ou só com as consoantes.
@@ -36,8 +39,9 @@ Doze atividades com as letras usadas nas atividades (a b e f h i k l m n o r s t
 - **Plantas**: olhe a foto e descubra o nome da planta; jogo da memória e folha para ligar foto e nome.
 - **Cores**: veja a cor e escolha a palavra; ficha para imprimir e pintar.
 - **Palavras cruzadas** e **caça-palavras**: natureza e animais, corpo e cores, com figuras como pistas.
-- **Caderno de exercícios**: nove exercícios com desenhos (escreva o nome, marque, ache o desenho, ligue, enumere, complete as vogais, conte as letras, ditado e desenhe), com gabarito.
-- **Caderno de palavras**: as palavras por tema, com desenho, para consultar ou imprimir.
+- **Caderno de exercícios**: treze exercícios com desenhos (escreva o nome, marque a correta, circule, ligue, enumere, complete as vogais, as consoantes e os pedaços, conte as letras, escreva em Haliti-Paresi, desenhe, caça-palavras por tema e folha de revisão), com gabarito.
+- **Palavras opostas**: oito pares de sentido contrário (grande e pequeno, dia e noite, branco e preto…), com jogos, fotos de bichos e memória para recortar.
+- **Caderno de palavras**: as palavras por tema, em Haliti-Paresi e em português, com desenho, para consultar ou imprimir.
 
 [**Abrir a pasta Crianças de 7 a 8 anos** →](../atividades/7-8-anos/index.html)
 

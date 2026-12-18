@@ -145,7 +145,7 @@
         b.addEventListener("click", function () { escolher(f.img); });
         grade.appendChild(b);
       });
-      var fechar = el("button", { type: "button", "class": "btn" , texto: "✕", "aria-label": "Fechar" });
+      var fechar = el("button", { type: "button", "class": "btn" , texto: "✕ Fechar", "aria-label": "Fechar" });
       fechar.addEventListener("click", function () { dialogo.close(); });
       dialogo.appendChild(el("p", { "class": "galeria-titulo", texto: "🖼" }));
       dialogo.appendChild(grade);

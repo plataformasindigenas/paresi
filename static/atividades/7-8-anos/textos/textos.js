@@ -2,8 +2,7 @@
  * 1. Ler: o texto aparece só em Haliti-Paresi.
  * 2. Interpretar: perguntas; a criança toca na palavra ou na frase do texto (em Haliti-Paresi) que responde.
  * 3. Copiar e desenhar: a criança copia cada frase em Haliti-Paresi e desenha o que ela conta
- *    (as crianças Haliti-Paresi aprendem primeiro a língua do povo; a tradução fica só no modo professor).
- * Fim: a tradução em português fica só para o professor (botão Professor).
+ * Fim: a tradução em português (as atividades são bilíngues).
  */
 (function () {
   const $ = s => document.querySelector(s);

@@ -79,8 +79,8 @@
         <div class="opcoes-planta" id="opcoes"></div>
         <p id="retorno" aria-live="polite"></p>
         <div class="acoes">
-          <button type="button" class="btn" id="reiniciar" aria-label="Recomeçar">↺</button>
-          <button type="button" class="btn principal" id="proxima" disabled aria-label="Próxima">→</button>
+          <button type="button" class="btn" id="reiniciar" aria-label="Recomeçar">↺ Recomeçar</button>
+          <button type="button" class="btn principal" id="proxima" disabled aria-label="Próxima">→ Próxima</button>
         </div>
       </div>
     </div>
@@ -88,7 +88,7 @@
       <div class="estrelas" id="estrelas"></div>
       <h2>★</h2>
       <p id="resultado" aria-live="polite"></p>
-      <div class="acoes" style="justify-content:center"><button type="button" class="btn principal" id="denovo" aria-label="Jogar de novo">↻</button></div>
+      <div class="acoes" style="justify-content:center"><button type="button" class="btn principal" id="denovo" aria-label="Jogar de novo">↻ Jogar de novo</button></div>
     </div>
   </section>
 
@@ -143,7 +143,7 @@
     $("pontos").textContent = "★ " + pontos;
     $("foto").src = q.foto; $("credito").textContent = "Foto: " + q.credito;
     $("retorno").textContent = ""; $("proxima").disabled = true;
-    $("proxima").textContent = n === ordem.length - 1 ? "★" : "→";
+    $("proxima").textContent = n === ordem.length - 1 ? "★ Ver resultado" : "→ Próxima";
     var ops = $("opcoes"); ops.innerHTML = "";
     embaralhar([q].concat(embaralhar(PLANTAS.filter(function (p) { return p !== q; })).slice(0, 2))).forEach(function (p) {
       var b = mk("button", "opcao"); b.type = "button";

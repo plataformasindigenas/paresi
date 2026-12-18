@@ -54,9 +54,9 @@
   <div class="barra">
     <b>2. Escreva os argumentos</b>
     <div class="acoes-folha">
-      <button type="button" class="btn principal" data-acao="imprimir" aria-label="Imprimir o que escrevi" title="Imprimir o que escrevi">🖨 ✎</button>
-      <button type="button" class="btn" data-acao="imprimir-branco" aria-label="Imprimir folha em branco" title="Imprimir folha em branco">🖨 ☐</button>
-      <button type="button" class="btn" data-acao="limpar" aria-label="Apagar" title="Apagar">✕</button>
+      <button type="button" class="btn principal" data-acao="imprimir" aria-label="Imprimir o que escrevi" title="Imprimir o que escrevi">🖨 ✎ Imprimir o que escrevi</button>
+      <button type="button" class="btn" data-acao="imprimir-branco" aria-label="Imprimir folha em branco" title="Imprimir folha em branco">🖨 ☐ Imprimir folha em branco</button>
+      <button type="button" class="btn" data-acao="limpar" aria-label="Apagar" title="Apagar">✕ Apagar</button>
     </div>
   </div>
 
@@ -109,7 +109,7 @@
         <button type="button" class="btn" data-seg="30">30 s</button>
         <button type="button" class="btn" data-seg="60">1 min</button>
         <button type="button" class="btn" data-seg="120">2 min</button>
-        <button type="button" class="btn principal" id="iniciar" aria-label="Começar ou parar">▶</button>
+        <button type="button" class="btn principal" id="iniciar" aria-label="Começar ou parar">▶ Começar</button>
       </div>
     </section>
     <section class="ferramenta">
@@ -171,12 +171,12 @@
   /* relógio */
   var total = 60, resta = 60, timer = null, rel = document.getElementById("relogio"), ini = document.getElementById("iniciar");
   function mostrar() { rel.textContent = Math.floor(resta / 60) + ":" + String(resta % 60).padStart(2, "0"); rel.classList.toggle("fim", resta === 0); }
-  function parar() { clearInterval(timer); timer = null; ini.textContent = "▶"; }
+  function parar() { clearInterval(timer); timer = null; ini.textContent = "▶ Começar"; }
   document.querySelectorAll("[data-seg]").forEach(function (b) { b.addEventListener("click", function () { parar(); total = resta = parseInt(b.dataset.seg, 10); mostrar(); }); });
   ini.addEventListener("click", function () {
     if (timer) { parar(); return; }
     if (resta === 0) resta = total;
-    ini.textContent = "⏸";
+    ini.textContent = "⏸ Parar";
     timer = setInterval(function () { resta--; mostrar(); if (resta <= 0) { resta = 0; mostrar(); parar(); } }, 1000);
   });
   mostrar();
