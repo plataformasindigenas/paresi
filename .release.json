@@ -1,0 +1,16 @@
+{
+  "project": "paresi",
+  "terradoc_version": "0.24.0",
+  "source_commit": "d04e1019872d9260cd5b9bf75ec9030126bf7949",
+  "source_ref": "desenhos-naturais",
+  "files": 595,
+  "bytes": 9494752,
+  "modules": {
+    "dictionary": 106,
+    "fauna": 15,
+    "ethnobotany": 11,
+    "encyclopedia": 3,
+    "bibliography": 8
+  },
+  "owned_by_terradoc": true
+}
