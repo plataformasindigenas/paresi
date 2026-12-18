@@ -76,11 +76,10 @@ NUMEROS = [(1, "hatita", "um", "awo"), (2, "hinama", "dois", "boloko"), (3, "han
 # A gramática não tem nomes para as formas: ficam em português. Exemplos: coisas com nome na lista
 # (palavra, desenho em contorno ou "").
 FORMAS = [
-    ("círculo", [("kamae", "kamae")]),
-    ("quadrado", []),
-    ("triângulo", []),
-    ("retângulo", []),
-    ("oval", [("etseti", "etseti")]),
+    # Só as formas que têm objeto Haliti-Paresi na lista (as outras saíram). A página das formas
+    # (static/atividades/5-6-anos/formas/) mostra a foto de cada objeto, em formas/img/.
+    ("círculo", [("abali", "")]),
+    ("oval", [("walatse", "")]),
 ]
 
 # ---------------------------------------------------------------- glossário (categorias da lista)
