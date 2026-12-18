@@ -29,7 +29,7 @@
   <a class="volta" href="../">← Crianças de 5 e 6 anos</a>
   <p class="olho">PINTAR · ESCREVER</p>
   <h1>Pinte e escreva</h1>
-  <p>Escolha um desenho e uma cor. Toque para encher um pedaço ou use o pincel. Quando quiser, veja a aquarela original da plataforma. Depois complete o nome em Haliti-Paresi.</p>
+  <p>Escolha um desenho e uma cor. Toque para encher um pedaço ou use o pincel. Quando quiser, veja a imagem original (foto ou aquarela). Depois complete o nome em Haliti-Paresi.</p>
   <div class="faixa"></div>
 </header>
 <main>
@@ -45,11 +45,11 @@
         <div class="paleta" id="paleta"></div>
         <div class="acoes" style="margin-bottom:8px">
           <button class="btn" id="limpa" type="button">Apagar a pintura</button>
-          <button class="btn" id="aquarela" type="button">👀 Ver a aquarela</button>
+          <button class="btn" id="aquarela" type="button">👀 Ver a imagem</button>
           <button class="btn" id="baixar" type="button">⬇ Guardar meu desenho</button>
         </div>
         <img id="original" alt="" hidden style="width:100%;border-radius:12px;border:2px solid #E4DDCB;background:#fff;margin-bottom:8px">
-        <p class="olho" style="margin-top:14px">COMPLETE O NOME EM BORORO</p>
+        <p class="olho" style="margin-top:14px">COMPLETE O NOME EM HALITI-PARESI</p>
         <div class="letras-palavra" id="nome"></div>
         <p class="retorno" id="ret"></p>
         <p class="pt" id="dica"></p>
@@ -60,7 +60,7 @@
       </div>
     </div>
   </section>
-  <p class="nota">Os desenhos de contorno foram feitos a partir das aquarelas da pasta 7 a 8 anos e dos desenhos (provisórios) dos objetos.</p>
+  <p class="nota">Os desenhos das coisas, plantas e da natureza são desenhos de linha feitos para pintar, com áreas fechadas. A onça, a anta, a queixada e a capivara foram desenhadas a partir das fotos do acervo da plataforma; os outros bichos saem das aquarelas da pasta 7 a 8 anos.</p>
 </main>
 <footer class="rodape">Plataforma Haliti-Paresi · uso educativo, distribuição gratuita.</footer>
 <script src="../../caderno/caderno-dados.js?v=6"></script>
@@ -76,14 +76,14 @@
   C.$('#limpa').onclick = () => pint && pint.limpa();
   let modo = 'balde';
   C.$('#modos').addEventListener('click', e => { const b = e.target.closest('[data-modo]'); if (!b) return; modo = b.dataset.modo; pint.modo = modo; C.$$('#modos button').forEach(x => x.classList.toggle('ativo', x === b)); });
-  C.$('#aquarela').onclick = () => { const o = C.$('#original'); o.src = C.img(D[atual].cor); o.hidden = !o.hidden; C.$('#aquarela').textContent = o.hidden ? '👀 Ver a aquarela' : '🙈 Esconder a aquarela'; };
+  C.$('#aquarela').onclick = () => { const o = C.$('#original'); o.src = C.img(D[atual].cor); o.hidden = !o.hidden; C.$('#aquarela').textContent = o.hidden ? '👀 Ver a imagem' : '🙈 Esconder a imagem'; };
   C.$('#baixar').onclick = () => { const a = document.createElement('a'); a.href = pint.png(); a.download = 'meu-desenho-' + D[atual].palavra + '.png'; a.click(); };
   function mostra(i) {
     atual = i; const x = D[i];
     C.$$('#mini button').forEach(b => b.setAttribute('aria-pressed', +b.dataset.i === i));
     const velho = C.$('#tela'), novo = velho.cloneNode(false); velho.replaceWith(novo);
     pint = C.pintura(novo, C.img(x.contorno)); pint.cor = cor; pint.modo = modo;
-    C.$('#original').hidden = true; C.$('#aquarela').textContent = '👀 Ver a aquarela';
+    C.$('#original').hidden = true; C.$('#aquarela').textContent = '👀 Ver a imagem';
     C.$('#nome').innerHTML = [...x.palavra].map((l, k) => k === 0 ? `<span>${l}</span>` : `<input class="letra-falta" maxlength="1" data-resp="${l}" aria-label="letra ${k + 1}" autocomplete="off" autocapitalize="off">`).join('');
     C.$('#dica').innerHTML = `Em português: ${esc(x.pt)}. A palavra tem ${x.palavra.length} letras. ${C.ouvir(x, ' ouvir')}`;
     C.$('#ret').textContent = '';

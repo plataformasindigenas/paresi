@@ -54,7 +54,7 @@ def img(p, pref):
 def credito(p):
     """Crédito curto, só das fotos (as aquarelas e os desenhos levam o crédito no rodapé)."""
     c = pal(p)["credito_imagem"]
-    return c.split(" (foto ")[0] if ("Wikimedia" in c or "iNaturalist" in c) else ""
+    return c.split(" (foto ")[0] if ("Wikimedia" in c or "iNaturalist" in c or "acervo" in c) else ""
 
 
 def item(p, pref):

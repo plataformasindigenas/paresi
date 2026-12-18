@@ -20,6 +20,8 @@ import csv, json, os, shutil, subprocess, sys, tempfile, unicodedata
 RAIZ = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 ATIV = os.path.join(RAIZ, "static", "atividades")
 SAIDA = os.path.join(ATIV, "caderno")
+# desenhos de linha para pintar (traço vetorial, um SVG por palavra); sem SVG aqui, o contorno sai da imagem
+TRACOS = os.path.join(RAIZ, "scripts", "atividades", "tracos")
 N = lambda s: unicodedata.normalize("NFC", s.strip())
 
 PAL = {}
@@ -51,6 +53,8 @@ DESENHOS = [
     "kamae", "kaimare", "zoretse", "one", "tsehali", "irikati", "atya", "iyeti", "tyairi",
     "hati", "koho", "ketse", "matalo", "zana", "ahite", "kani", "konaho", "zohitya", "kono",
     "komata", "maha", "etseti",
+    # bichos das fotos do acervo desta plataforma, em desenho de linha (scripts/atividades/foto_traco.py)
+    "txini", "kotyoi", "hawaretse", "oli",
 ]
 
 # ---------------------------------------------------------------- alfabeto para cobrir (5 e 6 anos)
@@ -117,13 +121,21 @@ def chrome():
     raise SystemExit("precisa do google-chrome ou chromium para passar os SVG para PNG")
 
 
-def svg_png(src, png, tmp):
+def svg_png(src, png, tmp, quadrado=False):
     html = os.path.join(tmp, "p.html")
+    w, h = (900, 900) if quadrado else (1200, 900)
     with open(html, "w") as f:
-        f.write(f'<html><body style="margin:0;background:#fff"><img src="file://{src}" style="width:1200px;height:900px;display:block"></body></html>')
+        f.write(f'<html><body style="margin:0;background:#fff"><img src="file://{src}" style="width:{w}px;height:{h}px;display:block"></body></html>')
     subprocess.run([chrome(), "--headless", "--disable-gpu", "--no-sandbox", "--hide-scrollbars",
-                    "--window-size=1200,900", f"--screenshot={png}", "file://" + html],
+                    f"--window-size={w},{h}", f"--screenshot={png}", "file://" + html],
                    check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+
+
+def traco_png(src, dst):
+    """PNG em tons de cinza do desenho de linha (sem tirar nem pôr nada)."""
+    import cv2
+    im = cv2.imread(src, cv2.IMREAD_GRAYSCALE)
+    cv2.imwrite(dst, im, [cv2.IMWRITE_PNG_COMPRESSION, 9])
 
 
 def contorno(src, dst, desenho=False, tam=900):
@@ -233,6 +245,18 @@ def main():
             subprocess.run([sys.executable, os.path.join(RAIZ, "scripts", "atividades", "desenhar.py"),
                             "--contorno", tmp], check=True, stdout=subprocess.DEVNULL)
             for x in desenhos:
+                foto = os.path.join(TRACOS, x["palavra"] + ".png")
+                if os.path.exists(foto):
+                    # desenho de linha tirado da foto do acervo (foto_traco.py): já está pronto
+                    traco_png(foto, os.path.join(ATIV, x["contorno"]))
+                    continue
+                traco = os.path.join(TRACOS, x["palavra"] + ".svg")
+                if os.path.exists(traco):
+                    # desenho de linha feito à mão (traço vetorial, áreas fechadas): vai direto para PNG
+                    png = os.path.join(tmp, x["palavra"] + "-traco.png")
+                    svg_png(traco, png, tmp, quadrado=True)
+                    traco_png(png, os.path.join(ATIV, x["contorno"]))
+                    continue
                 src = os.path.join(ATIV, x["cor"])
                 desenho = src.endswith(".svg")
                 if desenho:
