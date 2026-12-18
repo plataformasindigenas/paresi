@@ -1385,3 +1385,129 @@ window.CADERNO_FAUNA_DOIS_NOMES = [
   "dicionario": "Brandão 2014: ahoza = lobo (p. 37); wazolo = lobo (p. 223); “o outro nome do lobo é txowaware” (p. 326)"
  }
 ];
+window.CADERNO_NUMEROS = [
+ {
+  "n": 1,
+  "palavra": "hatita",
+  "pt": "um",
+  "emPortugues": false,
+  "desenho": "awo",
+  "desenhoPt": "ema",
+  "contorno": "caderno/contornos/awo.png"
+ },
+ {
+  "n": 2,
+  "palavra": "hinama",
+  "pt": "dois",
+  "emPortugues": false,
+  "desenho": "boloko",
+  "desenhoPt": "porco",
+  "contorno": "caderno/contornos/boloko.png"
+ },
+ {
+  "n": 3,
+  "palavra": "hanama",
+  "pt": "três",
+  "emPortugues": false,
+  "desenho": "kawalo",
+  "desenhoPt": "cavalo",
+  "contorno": "caderno/contornos/kawalo.png"
+ },
+ {
+  "n": 4,
+  "palavra": "zalakakoa",
+  "pt": "quatro",
+  "emPortugues": false,
+  "desenho": "onore",
+  "desenhoPt": "garça",
+  "contorno": "caderno/contornos/onore.png"
+ },
+ {
+  "n": 5,
+  "palavra": "hakahe",
+  "pt": "cinco",
+  "emPortugues": false,
+  "desenho": "etseti",
+  "desenhoPt": "ovo",
+  "contorno": "caderno/contornos/etseti.png"
+ },
+ {
+  "n": 6,
+  "palavra": "seis",
+  "pt": "seis",
+  "emPortugues": true,
+  "desenho": "koho",
+  "desenhoPt": "cesto",
+  "contorno": "caderno/contornos/koho.png"
+ },
+ {
+  "n": 7,
+  "palavra": "sete",
+  "pt": "sete",
+  "emPortugues": true,
+  "desenho": "matalo",
+  "desenhoPt": "panela",
+  "contorno": "caderno/contornos/matalo.png"
+ },
+ {
+  "n": 8,
+  "palavra": "oito",
+  "pt": "oito",
+  "emPortugues": true,
+  "desenho": "tsehali",
+  "desenhoPt": "pedra",
+  "contorno": "caderno/contornos/tsehali.png"
+ },
+ {
+  "n": 9,
+  "palavra": "nove",
+  "pt": "nove",
+  "emPortugues": true,
+  "desenho": "iyeti",
+  "desenhoPt": "flor",
+  "contorno": "caderno/contornos/iyeti.png"
+ },
+ {
+  "n": 10,
+  "palavra": "hinama kahe",
+  "pt": "dez",
+  "emPortugues": false,
+  "desenho": "kozeto",
+  "desenhoPt": "milho",
+  "contorno": "caderno/contornos/kozeto.png"
+ }
+];
+window.CADERNO_FORMAS = [
+ {
+  "forma": "círculo",
+  "exemplos": [
+   {
+    "palavra": "kamae",
+    "pt": "sol",
+    "contorno": "caderno/contornos/kamae.png"
+   }
+  ]
+ },
+ {
+  "forma": "quadrado",
+  "exemplos": []
+ },
+ {
+  "forma": "triângulo",
+  "exemplos": []
+ },
+ {
+  "forma": "retângulo",
+  "exemplos": []
+ },
+ {
+  "forma": "oval",
+  "exemplos": [
+   {
+    "palavra": "etseti",
+    "pt": "ovo",
+    "contorno": "caderno/contornos/etseti.png"
+   }
+  ]
+ }
+];

@@ -13,13 +13,16 @@ a instrução passa a aparecer nas duas línguas.
 
 ## Crianças de 5 e 6 anos
 
-Cinco atividades para começar a escrever: cobrir, pintar, desenhar e escrever.
+Sete atividades para começar a escrever: cobrir, pintar, contar, desenhar e escrever. Os modelos para cobrir têm traço contínuo,
+e embaixo há uma linha livre para a criança fazer sozinha.
 
-- **Natyo · Eu sou assim**: ficha para escrever o nome, a escola, a professora ou o professor, a mãe (*ama*) e o pai (*aba*), e desenhar a si mesmo.
-- **Linhas para cobrir**: oito tipos de linha, antes das letras.
-- **Alfabeto para cobrir e pintar**: a letra grande e a pequena, uma palavra e um desenho para pintar em cada letra.
+- **Linhas para cobrir**: oito caminhos, antes das letras, levando cada bicho até o que ele procura.
+- **Pinte e escreva**: 31 desenhos para pintar na tela ou no papel; a primeira letra do nome já vem escrita.
 - **Desenhe e escreva**: para cada letra, a criança desenha uma coisa cujo nome em Haliti-Paresi tem a letra e escreve o nome.
-- **Pinte e escreva**: 31 desenhos para pintar tocando na tela; a primeira letra do nome já vem escrita.
+- **Alfabeto para cobrir e pintar**: a letra grande e a pequena, uma palavra e um desenho para pintar em cada letra.
+- **Números para cobrir e contar**: de 1 a 10, com *hatita*, *hinama*, *hanama*, *zalakakoa*, *hakahe* e *hinama kahe* da gramática (de 6 a 9, em português, como se diz no dia a dia).
+- **Formas para cobrir e desenhar**: círculo, quadrado, triângulo, retângulo e oval, com exemplos como *kamae* (sol) e *etseti* (ovo).
+- **Natyo · Eu sou assim**: ficha para escrever o nome, a escola, a professora ou o professor, a mãe (*ama*) e o pai (*aba*), e desenhar a si mesmo.
 
 [**Abrir a pasta Crianças de 5 e 6 anos** →](../atividades/5-6-anos/index.html)
 

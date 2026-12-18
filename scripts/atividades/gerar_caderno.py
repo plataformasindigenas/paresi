@@ -54,6 +54,27 @@ ALFABETO = [
     ("t", "tikore"), ("w", "kawalo"), ("x", "katxolo"), ("y", "iyakare"), ("z", "zoretse"),
 ]
 
+# ---------------------------------------------------------------- números de 1 a 10 (5 e 6 anos)
+# Brandão (2014): 1 a 4 na p. 104 (Tabela 22); cinco (“uma mão”) e dez (“duas mãos”) na p. 106 (Tabela 23).
+# De 6 a 9 a gramática só dá a forma composta (“uma mão e N dedos”) e diz que no dia a dia se usam
+# os números em português (pp. 104 e 107): o nome fica em português, para os professores completarem.
+# (número, palavra da lista ou None, nome em português, desenho para contar: um objeto só por desenho)
+NUMEROS = [(1, "hatita", "um", "awo"), (2, "hinama", "dois", "boloko"), (3, "hanama", "três", "kawalo"),
+           (4, "zalakakoa", "quatro", "onore"), (5, "hakahe", "cinco", "etseti"), (6, None, "seis", "koho"),
+           (7, None, "sete", "matalo"), (8, None, "oito", "tsehali"), (9, None, "nove", "iyeti"),
+           (10, "hinama kahe", "dez", "kozeto")]
+
+# ---------------------------------------------------------------- formas (5 e 6 anos)
+# A gramática não tem nomes para as formas: ficam em português. Exemplos: coisas com nome na lista
+# (palavra, desenho em contorno ou "").
+FORMAS = [
+    ("círculo", [("kamae", "kamae")]),
+    ("quadrado", []),
+    ("triângulo", []),
+    ("retângulo", []),
+    ("oval", [("etseti", "etseti")]),
+]
+
 # ---------------------------------------------------------------- glossário (categorias da lista)
 GRUPOS = [
     ("animais", "Animais"), ("natureza", "Natureza"), ("plantas", "Plantas"), ("alimentos", "Alimentos"),
@@ -166,6 +187,16 @@ def main():
     if soltas:
         raise SystemExit(f"categoria sem grupo no glossário: {soltas}")
 
+    numeros = []
+    for n, p, pt, desenho in NUMEROS:
+        if p and pal(p)["portugues"] != pt:
+            raise SystemExit(f"número {n}: {p} não é {pt} na lista")
+        x = por_palavra[desenho]
+        numeros.append({"n": n, "palavra": p or pt, "pt": pt, "emPortugues": not p, "desenho": x["palavra"],
+                        "desenhoPt": x["pt"].split(",")[0], "contorno": x["contorno"]})
+    formas = [{"forma": nome, "exemplos": [{"palavra": p, "pt": pal(p)["portugues"], "contorno": por_palavra[d]["contorno"] if d else ""}
+                                           for p, d in ex]} for nome, ex in FORMAS]
+
     opostos = [[{"palavra": w, "pt": pal(w)["portugues"], "emoji": e, "audio": ""} for w, e in par] for par in OPOSTOS]
 
     def foto(w):
@@ -190,7 +221,8 @@ def main():
         for nome, val in (("CADERNO_DESENHOS", desenhos), ("CADERNO_ALFABETO", alfabeto),
                           ("CADERNO_GLOSSARIO", glossario), ("CADERNO_OPOSTOS", opostos),
                           ("CADERNO_SINONIMOS", sinonimos), ("CADERNO_FAUNA_OPOSTOS", fauna_opostos),
-                          ("CADERNO_FAUNA_DOIS_NOMES", fauna_dois)):
+                          ("CADERNO_FAUNA_DOIS_NOMES", fauna_dois), ("CADERNO_NUMEROS", numeros),
+                          ("CADERNO_FORMAS", formas)):
             f.write(f"window.{nome} = {json.dumps(val, ensure_ascii=False, indent=1)};\n")
 
     if "--sem-contornos" not in sys.argv:
@@ -210,7 +242,7 @@ def main():
 
     print(f"{len(desenhos)} desenhos, {len(alfabeto)} letras, "
           f"{sum(len(g['palavras']) for g in glossario)} palavras no glossário, {len(opostos)} pares de opostos, "
-          f"{len(sinonimos)} pares de sinônimos")
+          f"{len(sinonimos)} pares de sinônimos, {len(numeros)} números, {len(formas)} formas")
 
 
 if __name__ == "__main__":

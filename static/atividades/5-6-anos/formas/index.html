@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Formas para cobrir e desenhar · Atividades · Haliti-Paresi</title>
+<meta name="description" content="Círculo, quadrado, triângulo, retângulo e oval: cobrir cada forma com traço contínuo e reproduzir sozinho no espaço de baixo, com coisas que têm nome em Haliti-Paresi. Na tela e em folhas A4.">
+<link rel="icon" href="../../../images/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../vogais-consoantes/atividades.css">
+<link rel="stylesheet" href="../../caderno/caderno.css?v=4">
+<style>
+  .formas { display: flex; flex-wrap: wrap; gap: 8px; }
+  .formas button { display: flex; align-items: center; gap: 8px; font: 800 18px/1 Georgia, serif; padding: 0 14px 0 10px; height: 52px; border-radius: 10px; border: 0; cursor: pointer; color: #fff; background: var(--texto); }
+  .formas button svg { width: 30px; height: 30px; }
+  .formas button[aria-pressed="true"] { outline: 4px solid var(--pena); outline-offset: 2px; background: var(--urucum); }
+  .cartao-forma { display: grid; grid-template-columns: 1fr 1.2fr; gap: 18px; align-items: start; }
+  .cobrir { aspect-ratio: 1; }
+  .nome-forma { font: 800 40px/1.1 Georgia, serif; margin: 0 0 6px; color: var(--urucum); }
+  .exemplos { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 8px; }
+  .exemplos div { background: #fff; border: 2px solid #E4DDCB; border-radius: 12px; padding: 8px 12px; text-align: center; min-width: 110px; }
+  .exemplos img { width: 96px; height: 72px; object-fit: contain; display: block; margin: 0 auto 4px; }
+  .exemplos b { font: 800 20px Georgia, serif; display: block; } .exemplos small { color: var(--cinza); }
+  .linha-cobrir { height: 120px; margin-top: 6px; }
+  @media (max-width: 720px) { .cartao-forma { grid-template-columns: 1fr; } }
+  @media print {
+    .ficha .bf { display: grid; grid-template-columns: 50mm 1fr; gap: 2mm 6mm; align-items: center; break-inside: avoid; margin-bottom: 2mm; padding-bottom: 2mm; border-bottom: 1.5px solid #ddd; }
+    .ficha .bf svg.grande { width: 46mm; height: 38mm; }
+    .ficha .bf .nome { font: 800 22pt Georgia, serif; margin: 0; color: var(--urucum); }
+    .ficha .bf .ex { display: flex; flex-wrap: wrap; gap: 3mm; margin-top: 2mm; font-size: 10.5pt; }
+    .ficha .bf .ex span { border: 1px solid #ccc; border-radius: 2mm; padding: 1mm 2.5mm; display: flex; align-items: center; gap: 2mm; }
+    .ficha .bf .ex img { width: 14mm; height: 11mm; object-fit: contain; }
+    .ficha .bf .ex b { font: 800 12pt "Courier New", monospace; }
+    .ficha .bf svg.trilho { grid-column: 1 / -1; width: 100%; height: 24mm; }
+    .ficha .bf .livre { grid-column: 1 / -1; height: 25mm; border-bottom: 1.2px solid #A3311F; }
+  }
+</style>
+</head>
+<body>
+<header class="topo">
+  <a class="volta" href="../">← Crianças de 5 e 6 anos</a>
+  <p class="olho">COBRIR · DESENHAR · RECONHECER</p>
+  <h1>Formas para cobrir e desenhar</h1>
+  <p>Escolha uma forma. Cubra a forma cinza com o dedo, começando no ponto verde. Depois desenhe a forma sozinho no espaço de baixo.</p>
+  <div class="faixa"></div>
+</header>
+<main>
+  <div class="barra">
+    <div class="formas" id="formas" aria-label="Formas"></div>
+    <div class="acoes">
+      <button class="btn" id="imp1" type="button">🖨 Esta forma</button>
+      <button class="btn principal" id="impTudo" type="button">🖨 As 5 formas (3 folhas)</button>
+    </div>
+  </div>
+  <section class="cartao-ativ" id="cartao"></section>
+  <p class="nota">As formas são as principais: círculo, quadrado, triângulo, retângulo e oval. A gramática de Brandão (2014) não traz nomes em Haliti-Paresi para as formas, por isso os nomes ficam em português;
+  os exemplos são coisas que têm nome em Haliti-Paresi na gramática: <i>kamae</i> (sol, p. 176) e <i>etseti</i> (ovo, p. 171). Para o quadrado, o triângulo e o retângulo a criança procura um exemplo em volta e desenha.
+  As formas para cobrir têm traço contínuo, e embaixo há um espaço livre com linha para a criança reproduzir sozinha.</p>
+</main>
+<footer class="rodape">Plataforma Haliti-Paresi · uso educativo, distribuição gratuita.</footer>
+<script src="../../caderno/caderno-dados.js?v=6"></script>
+<script src="../../caderno/caderno.js?v=3"></script>
+<script>
+(function () {
+  const C = CADERNO, F = CADERNO_FORMAS, esc = C.esc;
+  // caminho de cada forma dentro de uma caixa (x, y, largura, altura), centrado
+  const FORMA = {
+    'círculo': (x, y, w, h) => { const r = Math.min(w, h) / 2, cx = x + w / 2, cy = y + h / 2; return `M${cx + r} ${cy} A${r} ${r} 0 1 1 ${cx - r} ${cy} A${r} ${r} 0 1 1 ${cx + r} ${cy} Z`; },
+    'quadrado': (x, y, w, h) => { const l = Math.min(w, h), a = x + (w - l) / 2, b = y + (h - l) / 2; return `M${a} ${b} H${a + l} V${b + l} H${a} Z`; },
+    'triângulo': (x, y, w, h) => { const l = Math.min(w, h / .866), a = x + (w - l) / 2, b = y + (h - l * .866) / 2; return `M${a + l / 2} ${b} L${a + l} ${b + l * .866} H${a} Z`; },
+    'retângulo': (x, y, w, h) => { let L = Math.min(w, h * 1.75), A = L / 1.75; const a = x + (w - L) / 2, b = y + (h - A) / 2; return `M${a} ${b} H${a + L} V${b + A} H${a} Z`; },
+    'oval': (x, y, w, h) => { const ry = h / 2, rx = Math.min(w / 2, ry * .68), cx = x + w / 2, cy = y + h / 2; return `M${cx} ${cy - ry} A${rx} ${ry} 0 1 1 ${cx} ${cy + ry} A${rx} ${ry} 0 1 1 ${cx} ${cy - ry} Z`; },
+  };
+  // ponto de começo (onde a criança põe o dedo ou o lápis)
+  const COMECO = {
+    'círculo': (x, y, w, h) => [x + w / 2 + Math.min(w, h) / 2, y + h / 2],
+    'quadrado': (x, y, w, h) => { const l = Math.min(w, h); return [x + (w - l) / 2, y + (h - l) / 2]; },
+    'triângulo': (x, y, w, h) => { const l = Math.min(w, h / .866); return [x + w / 2, y + (h - l * .866) / 2]; },
+    'retângulo': (x, y, w, h) => { const L = Math.min(w, h * 1.75); return [x + (w - L) / 2, y + (h - L / 1.75) / 2]; },
+    'oval': (x, y, w, h) => [x + w / 2, y],
+  };
+  const icone = f => `<svg viewBox="0 0 40 40"><path d="${FORMA[f](5, 7, 30, 26)}" fill="none" stroke="#fff" stroke-width="3"/></svg>`;
+  let atual = 0;
+  C.$('#formas').innerHTML = F.map((x, i) => `<button type="button" data-i="${i}">${icone(x.forma)}${x.forma}</button>`).join('');
+  C.$('#formas').addEventListener('click', e => { const b = e.target.closest('button'); if (b) mostra(+b.dataset.i); });
+
+  // fundo das telas: formas em traço contínuo cinza claro, ponto verde de começo e linha de base
+  function guia(f, caixas, base) {
+    return (ctx, W, H) => {
+      ctx.clearRect(0, 0, W, H);
+      ctx.save(); ctx.lineWidth = 5; ctx.strokeStyle = '#C9C5B5'; ctx.lineJoin = 'round';
+      caixas(W, H).forEach(c => ctx.stroke(new Path2D(FORMA[f](...c)))); ctx.restore();
+      ctx.fillStyle = '#2F7D4F'; caixas(W, H).forEach(c => { const [px, py] = COMECO[f](...c); ctx.beginPath(); ctx.arc(px, py, 6, 0, 7); ctx.fill(); });
+      if (base) { ctx.strokeStyle = '#A3311F'; ctx.lineWidth = 1.5; ctx.beginPath(); ctx.moveTo(8, H - 6); ctx.lineTo(W - 8, H - 6); ctx.stroke(); }
+    };
+  }
+  const fila = (W, H) => { const h = H - 26, n = Math.max(3, Math.floor((W - 20) / (h * 1.9 + 16))), w = (W - 20) / n; return Array.from({ length: n }, (_, k) => [10 + k * w + 8, 10, w - 16, h]); };
+  function mostra(i) {
+    atual = i; const x = F[i];
+    C.$$('#formas button').forEach(b => b.setAttribute('aria-pressed', +b.dataset.i === i));
+    const ex = x.exemplos.length
+      ? `<p style="margin:0">Coisas com essa forma, com o nome em Haliti-Paresi:</p><div class="exemplos">${x.exemplos.map(e => `<div>${e.contorno ? `<img src="${C.img(e.contorno)}" alt="">` : ''}<b>${esc(e.palavra)}</b><small>${esc(e.pt)}</small></div>`).join('')}</div>`
+      : `<p style="margin:0">Procure em volta: o que tem forma de ${x.forma}? Desenhe no espaço de baixo.</p>`;
+    C.$('#cartao').innerHTML = `<div class="cartao-forma">
+      <div><div class="quadro-desenho cobrir"><canvas id="cv1"></canvas></div><button class="btn" type="button" id="ap1" style="margin-top:8px">Apagar</button></div>
+      <div><p class="nome-forma">${x.forma}</p>${ex}</div></div>
+      <p class="olho" style="margin-top:12px">AGORA COBRIR AS FORMAS PEQUENAS</p>
+      <div class="quadro-desenho linha-cobrir"><canvas id="cv2"></canvas></div>
+      <p class="olho" style="margin-top:12px">AGORA DESENHE SOZINHO NO ESPAÇO</p>
+      <div class="quadro-desenho linha-cobrir"><canvas id="cv3"></canvas></div>
+      <button class="btn" type="button" id="ap2" style="margin-top:8px">Apagar as linhas</button>`;
+    const q1 = C.quadro(C.$('#cv1'), { cor: '#A3311F', largura: 12, fundo: guia(x.forma, (W, H) => [[W * .12, H * .12, W * .76, H * .76]]) });
+    const q2 = C.quadro(C.$('#cv2'), { cor: '#1B1D24', largura: 6, fundo: guia(x.forma, fila, true) });
+    const q3 = C.quadro(C.$('#cv3'), { cor: '#1B1D24', largura: 6, fundo: guia(x.forma, () => [], true) });
+    C.$('#ap1').onclick = () => q1.limpa();
+    C.$('#ap2').onclick = () => { q2.limpa(); q3.limpa(); };
+  }
+
+  const bloco = x => {
+    const f = x.forma, ponto = c => { const [px, py] = COMECO[f](...c); return `<circle cx="${px}" cy="${py}" r="4" fill="#2F7D4F"/>`; };
+    const g = [12, 10, 156, 120];
+    const grande = `<svg class="grande" viewBox="0 0 180 140"><path d="${FORMA[f](...g)}" fill="none" stroke="#333" stroke-width="2.5"/>${ponto(g)}</svg>`;
+    const caixas = Array.from({ length: f === 'retângulo' ? 5 : 7 }, (_, k, a, n = f === 'retângulo' ? 5 : 7) => [10 + k * (680 / n) + 10, 8, 680 / n - 20, 72]);
+    const trilho = `<svg class="trilho" viewBox="0 0 700 92" preserveAspectRatio="xMidYMid meet">${caixas.map(c => `<path d="${FORMA[f](...c)}" fill="none" stroke="#9A9A9A" stroke-width="2.2"/>${ponto(c)}`).join('')}<line x1="0" y1="88" x2="700" y2="88" stroke="#A3311F" stroke-width="1.2"/></svg>`;
+    const ex = x.exemplos.length
+      ? `<p style="margin:1mm 0 0;font-size:10.5pt">Coisas com essa forma, com o nome em Haliti-Paresi:</p><div class="ex">${x.exemplos.map(e => `<span>${e.contorno ? `<img src="${C.img(e.contorno)}" alt="">` : ''}<b>${esc(e.palavra)}</b> ${esc(e.pt)}</span>`).join('')}</div>`
+      : `<p style="margin:1mm 0 0;font-size:10.5pt">Procure em volta: o que tem forma de ${f}? Desenhe no espaço de baixo.</p>`;
+    return `<div class="bf">${grande}<div><p class="nome">${f}</p>${ex}</div>${trilho}<div class="livre"></div></div>`;
+  };
+  const instr = 'Cubra a forma grande e as formas cinza com o lápis, começando no ponto verde. No espaço de baixo, desenhe a forma sozinho, em cima da linha.';
+  C.$('#imp1').onclick = () => C.imprimir([C.folha('Formas · ' + F[atual].forma, instr, bloco(F[atual]))]);
+  C.$('#impTudo').onclick = () => { const f = []; for (let i = 0; i < F.length; i += 2) f.push(C.folha('Formas', instr, F.slice(i, i + 2).map(bloco).join(''))); C.imprimir(f); };
+  mostra(0);
+})();
+</script>
+</body>
+</html>

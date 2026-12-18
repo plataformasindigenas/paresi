@@ -9,7 +9,7 @@ Haliti-Paresi children speak both languages, Haliti-Paresi and Portuguese, so th
 
 ## Children aged 5 and 6
 
-Five activities to start writing: an "I am like this" sheet (*natyo*), lines to trace, an alphabet to trace and colour, draw-and-write for each letter, and 31 drawings to colour and name.
+Seven activities to start writing: lines to trace, 31 drawings to colour and name, draw-and-write for each letter, an alphabet to trace and colour, numbers 1 to 10 to trace and count (6 to 9 in Portuguese, as used day to day), shapes to trace and draw, and an "I am like this" sheet (*natyo*). Tracing models use a solid line, with a blank line below for the child to try alone.
 
 [**Open the folder Children aged 5 and 6** →](../atividades/5-6-anos/index.html)
 
