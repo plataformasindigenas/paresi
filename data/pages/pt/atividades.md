@@ -7,7 +7,7 @@ Jogos e propostas para aprender, praticar e compartilhar a **língua Haliti-Pare
 modelo das Atividades da Plataforma Boe Eno Moto. Funcionam no computador e no celular, e quase todas têm folha A4 para imprimir.
 
 As crianças Haliti-Paresi falam as duas línguas, Haliti-Paresi e português, por isso as atividades são **bilíngues**:
-as palavras aparecem em Haliti-Paresi e o português fica à vista, ao lado, como nas Atividades da Plataforma Boe Eno Moto.
+as palavras aparecem em Haliti-Paresi e o português fica à vista, ao lado.
 As instruções estão em português; as professoras e os professores Haliti-Paresi podem escrever a tradução mais tarde, e então
 a instrução passa a aparecer nas duas línguas.
 
