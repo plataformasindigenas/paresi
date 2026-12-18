@@ -1,0 +1,16 @@
+{
+  "project": "paresi",
+  "terradoc_version": "0.24.0",
+  "source_commit": "055cadd902fa34daab0a4c5f9d2c9f932b9bd308",
+  "source_ref": "atividades-livro-pintar-formas",
+  "files": 639,
+  "bytes": 12411958,
+  "modules": {
+    "dictionary": 106,
+    "fauna": 15,
+    "ethnobotany": 11,
+    "encyclopedia": 3,
+    "bibliography": 8
+  },
+  "owned_by_terradoc": true
+}

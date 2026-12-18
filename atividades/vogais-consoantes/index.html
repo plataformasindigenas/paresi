@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vogais e consoantes · Atividades · Haliti-Paresi</title>
+<meta name="description" content="Atividades para crianças com o alfabeto Haliti-Paresi: vogais e consoantes com objetos e animais.">
+<link rel="stylesheet" href="atividades.css">
+<link rel="stylesheet" href="../comum/professor.css?v=1">
+<script src="../comum/instrucoes.js?v=1"></script>
+<script src="../comum/professor.js?v=1"></script>
+</head>
+<body>
+<header class="topo">
+  <a class="volta" href="../7-8-anos/">← Crianças de 7 a 8 anos</a>
+  <h1 data-i18n="vogais.capa.titulo">Vogais e consoantes</h1>
+  <p>Vogais e consoantes do alfabeto Haliti-Paresi com objetos, natureza e animais · Plataforma Haliti-Paresi</p>
+  <div class="faixa"></div>
+</header>
+<main>
+  <h2>As letras da escrita Haliti-Paresi</h2>
+  <p>18 letras, na escrita da gramática de Brandão (2014); a escrita e a ordem ainda serão definidas com os professores. As <b style="color:var(--urucum)">vogais</b> estão em vermelho e as <b>consoantes</b> em preto.</p>
+  <div class="alfabeto" id="alfabeto"></div>
+
+  <div class="cartoes">
+    <a class="cartao" href="so-vogais.html">
+      <h2>Só as vogais</h2>
+      <p>Cada palavra aparece só com as vogais. Olhe a imagem e descubra qual é a palavra.</p>
+      <div class="exemplo" id="ex-v"></div>
+    </a>
+    <a class="cartao" href="so-consoantes.html">
+      <h2>Só as consoantes</h2>
+      <p>Agora as palavras aparecem só com as consoantes. Qual delas combina com a imagem?</p>
+      <div class="exemplo" id="ex-c"></div>
+    </a>
+  </div>
+
+  <p class="nota" style="margin-top:28px">Cada atividade tem dois temas (<b>Objetos e natureza</b> e <b>Animais</b>) e imprime uma ficha A4 com gabarito.
+  As palavras vêm da gramática da língua Haliti-Paresi de Brandão (2014), com a página de cada uma em data/atividades-palavras.tsv.
+  As grafias ainda serão conferidas por professoras e professores Haliti-Paresi. Imagens: fotos livres (Wikimedia Commons, iNaturalist), aquarelas genéricas das Atividades da Plataforma Boe Eno Moto e desenhos novos; créditos em data/atividades-palavras.tsv.</p>
+</main>
+<footer class="rodape"><a href="../7-8-anos/">← Crianças de 7 a 8 anos</a> · Plataforma Haliti-Paresi · uso educativo, distribuição gratuita.</footer>
+<script src="dados.js"></script>
+<script>
+  const azul = (w, f) => [...w].map(l => {
+    const v = VOGAIS.includes(l);
+    return f(v) ? `<span class="letra ${v ? "v" : "c"}">${l}</span>` : `<span class="letra oculta">_</span>`;
+  }).join("");
+  document.getElementById("alfabeto").innerHTML = ALFABETO.map(l =>
+    `<span class="letra ${VOGAIS.includes(l) ? "v" : "c"}" style="font-size:24px">${l}</span>`).join("");
+  document.getElementById("ex-v").innerHTML = azul("kamae", v => v);
+  document.getElementById("ex-c").innerHTML = azul("kamae", v => !v);
+</script>
+</body>
+</html>
